@@ -120,7 +120,7 @@
     "ctaStarter": "Colibri Starter ↗",
     "termPath": "~/opencolibri",
     "termLines": [
-      { "type": "cmd", "text": "gh repo fork opencolibri/colibri-starter" },
+      { "type": "cmd", "text": "gh repo fork opencolibri/starter" },
       { "type": "ok", "text": "Fork erstellt" },
       { "type": "cmd", "text": "git switch -c fix/mein-fix" },
       { "type": "dim", "text": "programmieren, testen, dokumentieren" },
