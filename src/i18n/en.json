@@ -26,7 +26,11 @@
     "contribute": "Contribute",
     "github": "GitHub ↗",
     "cta": "Join",
-    "menu": "Menu"
+    "menu": "Menu",
+    "theme": "Color scheme",
+    "themeAuto": "Auto (system)",
+    "themeLight": "Light",
+    "themeDark": "Dark"
   },
   "hero": {
     "title": "Open source e‑commerce, maintained together.",

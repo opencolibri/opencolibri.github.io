@@ -26,7 +26,11 @@
     "contribute": "Mitmachen",
     "github": "GitHub ↗",
     "cta": "Beitreten",
-    "menu": "Menü"
+    "menu": "Menü",
+    "theme": "Farbschema",
+    "themeAuto": "Automatisch (System)",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel"
   },
   "hero": {
     "title": "E‑Commerce als Open Source, gemeinsam gepflegt.",

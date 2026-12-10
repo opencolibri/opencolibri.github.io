@@ -26,7 +26,11 @@
     "contribute": "Contribuie",
     "github": "GitHub ↗",
     "cta": "Alătură-te",
-    "menu": "Meniu"
+    "menu": "Meniu",
+    "theme": "Temă",
+    "themeAuto": "Automat (sistem)",
+    "themeLight": "Luminoasă",
+    "themeDark": "Întunecată"
   },
   "hero": {
     "title": "E‑commerce open source, întreținut împreună.",

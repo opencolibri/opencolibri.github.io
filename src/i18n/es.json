@@ -26,7 +26,11 @@
     "contribute": "Contribuir",
     "github": "GitHub ↗",
     "cta": "Unirse",
-    "menu": "Menú"
+    "menu": "Menú",
+    "theme": "Tema",
+    "themeAuto": "Automático (sistema)",
+    "themeLight": "Claro",
+    "themeDark": "Oscuro"
   },
   "hero": {
     "title": "E‑commerce de código abierto, mantenido entre todos.",
