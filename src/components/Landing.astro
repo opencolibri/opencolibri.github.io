@@ -1,5 +1,6 @@
 ---
 import LangSwitcher from './LangSwitcher.astro';
+import ThemeSwitcher from './ThemeSwitcher.astro';
 import type { Locale, Translations } from '../i18n/utils';
 
 interface Props {
@@ -35,6 +36,7 @@ const sections = [
     <a href="#top" class="brand"><img src={asset('images/logo.svg')} alt="" width="36" height="32" class="brand-logo" />OpenColibri<span class="dot"></span></a>
     <div class="nav-links">
       {sections.map((s) => <a href={`#${s.id}`}>{s.label}</a>)}
+      <ThemeSwitcher t={t} />
       <a href={org} target="_blank" rel="noopener" class="btn btn-ghost nav-github">{t.nav.github}</a>
       <a href="#contribute" class="btn btn-primary nav-cta">{t.nav.cta}</a>
       <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label={t.nav.menu}>
