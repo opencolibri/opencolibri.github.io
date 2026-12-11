@@ -301,6 +301,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .foot .col a { display: block; text-decoration: none; color: var(--ink-soft); font-size: .92rem; padding: .28rem 0; transition: color .15s; }
 .foot .col a.hl { color: var(--teal); }
 .foot .col a:hover { color: var(--ink); }
+.foot .col a.social { display: flex; align-items: center; gap: .6rem; }
 
 .reveal { opacity: 1; transform: none; }
 
