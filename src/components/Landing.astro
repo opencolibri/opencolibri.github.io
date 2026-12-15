@@ -16,9 +16,13 @@ const starterSite = 'https://starter.opencolibri.org/';
 const starterDocs = 'https://starter.opencolibri.org/docs/';
 const starterRepo = `${org}/starter`;
 const devKitDocs = `${starterDocs}dev-kit/`;
+const plugins = [
+  { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
+] as const;
 const sections = [
   { id: 'why', label: t.nav.why },
   { id: 'projects', label: t.nav.projects },
+  { id: 'plugins', label: t.nav.plugins },
   { id: 'principles', label: t.nav.principles },
   { id: 'contribute', label: t.nav.contribute },
 ];
@@ -168,7 +172,46 @@ const sections = [
   </div>
 </section>
 
-<section class="sov-sec sec-muted" id="principles">
+<section class="plug-sec sec-muted" id="plugins">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>{t.plugins.title}</h2>
+      <p class="intro">{t.plugins.intro}</p>
+    </div>
+
+    <ul class="plug-grid">
+      {plugins.map((plugin) => {
+        const copy = t.plugins.items[plugin.key];
+        return (
+          <li class="plug">
+            <div class="plug-head">
+              <span class="tag">{copy.tag}</span>
+              <span class="plug-status">{copy.status}</span>
+            </div>
+            <h3>{copy.title}</h3>
+            <p>{copy.p}</p>
+            <ul class="plug-meta">
+              {copy.meta.map((item) => <li>{item}</li>)}
+            </ul>
+            <code class="plug-install">composer require {plugin.package}</code>
+            <div class="plug-links">
+              <a href={`${org}/${plugin.repo}`} target="_blank" rel="noopener" class="btn btn-primary">{t.plugins.docs}</a>
+              <a href={`https://packagist.org/packages/${plugin.package}`} target="_blank" rel="noopener" class="btn btn-ghost">Packagist ↗</a>
+            </div>
+          </li>
+        );
+      })}
+      <li class="plug plug-yours">
+        <span class="tag">{t.plugins.yours.tag}</span>
+        <h3>{t.plugins.yours.title}</h3>
+        <p>{t.plugins.yours.p}</p>
+        <a href="#contribute" class="plug-cta">{t.plugins.yours.cta}</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="sov-sec" id="principles">
   <div class="wrap">
     <div class="section-head">
       <h2>{t.principles.title}</h2>

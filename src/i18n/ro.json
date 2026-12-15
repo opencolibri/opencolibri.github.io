@@ -22,6 +22,7 @@
   "nav": {
     "why": "De ce",
     "projects": "Proiecte",
+    "plugins": "Pluginuri",
     "principles": "Principii",
     "contribute": "Contribuie",
     "github": "GitHub ↗",
@@ -85,6 +86,31 @@
       { "name": "starter-menu", "p": "Ascunde elementele din meniul de administrare de care nu ai nevoie." },
       { "name": "starter-upsun", "p": "Configurează, verifică și publică o aplicație Sylius pe Upsun." }
     ]
+  },
+  "plugins": {
+    "title": "Pluginuri Sylius",
+    "intro": "Pluginuri de instalat în orice magazin Sylius 2, cu sau fără Colibri Starter. Primul tocmai s-a alăturat organizației.",
+    "docs": "Documentație ↗",
+    "items": {
+      "mondialRelay": {
+        "tag": "Livrare",
+        "status": "Etichete în curând",
+        "title": "Mondial Relay",
+        "p": "Clientul alege un punct de ridicare Mondial Relay la finalizarea comenzii, cele mai apropiate primele. Se bazează pe pluginul de puncte de ridicare Setono, care afișează alegerea și o salvează pe expediere.",
+        "meta": [
+          "Sylius 2",
+          "PHP 8.2+",
+          "Pluginul de puncte de ridicare Setono",
+          "MIT"
+        ]
+      }
+    },
+    "yours": {
+      "tag": "Pluginul tău?",
+      "title": "Următorul ar putea fi al tău",
+      "p": "Încredințează pluginul tău Sylius către OpenColibri: primește co‑mentenanți, CI și documentație comune și nu mai depinde doar de tine.",
+      "cta": "Propune un plugin →"
+    }
   },
   "principles": {
     "title": "Principiile noastre",
