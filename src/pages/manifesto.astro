@@ -1,0 +1,41 @@
+---
+import { getEntry, render } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import ThemeSwitcher from '../components/ThemeSwitcher.astro';
+import { defaultLocale, getTranslations } from '../i18n/utils';
+
+// The manifesto exists in English only: one page, fetched from opencolibri/.github at build time.
+const t = getTranslations(defaultLocale);
+const entry = await getEntry('manifesto', 'manifesto');
+if (!entry) throw new Error('The manifesto was not loaded.');
+const { Content } = await render(entry);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const asset = (path: string) => `${base}/${path.replace(/^\//, '')}`;
+const { title, url } = entry.data as { title: string; url: string };
+---
+
+<Layout locale={defaultLocale} t={t} page={{ title: `${title} · OpenColibri`, description: t.meta.description, path: 'manifesto/' }}>
+  <nav>
+    <div class="wrap nav-in">
+      <a href={`${base}/`} class="brand"><img src={asset('images/logo.svg')} alt="" width="36" height="32" class="brand-logo" />OpenColibri<span class="dot"></span></a>
+      <div class="nav-links">
+        <ThemeSwitcher t={t} />
+        <a href={url} target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="manifesto">
+    <div class="wrap">
+      <a href={`${base}/`} class="manifesto-back">← OpenColibri</a>
+      <h1>{title}</h1>
+      <div class="manifesto-body">
+        <Content />
+      </div>
+      <p class="manifesto-source">
+        This page is built from <a href={url} target="_blank" rel="noopener">MANIFESTO.md</a> in
+        <code>opencolibri/.github</code>: propose a change there.
+      </p>
+    </div>
+  </main>
+</Layout>

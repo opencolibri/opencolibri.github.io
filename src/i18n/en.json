@@ -116,7 +116,7 @@
   "principles": {
     "title": "Our principles",
     "intro": "Every project hosted by OpenColibri commits to the same rules.",
-    "manifesto": "Read the manifesto ↗",
+    "manifesto": "Read the manifesto →",
     "manifestoNote": "Draft, open for discussion.",
     "cards": [
       {
@@ -165,7 +165,7 @@
     ]
   },
   "footer": {
-    "manifesto": "Manifesto ↗",
+    "manifesto": "Manifesto",
     "org": "OpenColibri",
     "resources": "Resources"
   }

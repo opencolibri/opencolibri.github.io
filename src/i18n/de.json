@@ -116,7 +116,7 @@
   "principles": {
     "title": "Unsere Grundsätze",
     "intro": "Jedes von OpenColibri beherbergte Projekt verpflichtet sich zu denselben Regeln.",
-    "manifesto": "Das Manifest lesen ↗",
+    "manifesto": "Das Manifest lesen →",
     "manifestoNote": "Entwurf auf Englisch, offen zur Diskussion.",
     "cards": [
       {
@@ -165,7 +165,7 @@
     ]
   },
   "footer": {
-    "manifesto": "Manifest ↗",
+    "manifesto": "Manifest",
     "org": "OpenColibri",
     "resources": "Ressourcen"
   }
