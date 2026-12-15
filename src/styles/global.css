@@ -254,6 +254,9 @@ nav {
 .feats .k { font-weight: 600; color: var(--cyan-ink); line-height: 1.55; }
 .feats .ft { font-size: .97rem; color: var(--on-dark-soft); line-height: 1.55; }
 .feats .ft b { color: #fff; font-weight: 600; }
+.feats .ft a { color: var(--cyan-ink); text-underline-offset: 3px; }
+.feats .ft a b { color: inherit; }
+.feats .ft a:hover { color: #fff; }
 .found-cta { display: flex; flex-wrap: wrap; gap: .8rem; }
 
 
@@ -263,7 +266,7 @@ nav {
 .term .bar { display: flex; align-items: center; gap: .45rem; padding: .9rem 1rem; border-bottom: 1px solid rgb(29 202 218 / .16); }
 .term .bar i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
 .term .bar .p { margin-left: .6rem; color: var(--cyan-ink); opacity: .85; font-size: .74rem; }
-.term .body { padding: 1.3rem 1.4rem; color: var(--term-dim); line-height: 1.95; }
+.term .body { padding: 1.3rem 1.4rem; color: var(--term-dim); line-height: 1.95; overflow-wrap: anywhere; }
 .term .cmd { color: var(--term-cmd); }
 .term .cmd::before { content: "$ "; color: var(--term-prompt); }
 .term .ok { color: var(--term-ok); }
@@ -378,6 +381,8 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .pkg:hover { border-color: var(--teal); transform: translateY(-2px); }
 .pkg-name { font-family: var(--mono); font-size: .86rem; font-weight: 500; color: var(--teal); }
 .pkg-desc { color: var(--ink-soft); font-size: .93rem; line-height: 1.5; }
+.pkg-all { display: inline-block; margin-top: 1.2rem; color: var(--teal); font-weight: 600; text-decoration: none; }
+.pkg-all:hover { text-decoration: underline; }
 
 /* ---- Plugins ---- */
 .plug-sec .section-head { margin-bottom: clamp(2rem, 4vw, 2.8rem); }
