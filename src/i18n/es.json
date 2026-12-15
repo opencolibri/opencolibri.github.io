@@ -22,6 +22,7 @@
   "nav": {
     "why": "Por qué",
     "projects": "Proyectos",
+    "plugins": "Plugins",
     "principles": "Principios",
     "contribute": "Contribuir",
     "github": "GitHub ↗",
@@ -85,6 +86,31 @@
       { "name": "starter-menu", "p": "Oculta las entradas del panel de administración que no necesitas." },
       { "name": "starter-upsun", "p": "Configura, comprueba y despliega una aplicación Sylius en Upsun." }
     ]
+  },
+  "plugins": {
+    "title": "Plugins de Sylius",
+    "intro": "Plugins para instalar en cualquier tienda Sylius 2, con o sin Colibri Starter. El primero acaba de unirse a la organización.",
+    "docs": "Documentación ↗",
+    "items": {
+      "mondialRelay": {
+        "tag": "Envío",
+        "status": "Etiquetas próximamente",
+        "title": "Mondial Relay",
+        "p": "Permite al cliente elegir un punto de recogida Mondial Relay al finalizar la compra, los más cercanos primero. Se apoya en el plugin de puntos de recogida de Setono, que muestra la elección y la guarda en el envío.",
+        "meta": [
+          "Sylius 2",
+          "PHP 8.2+",
+          "Plugin de puntos de recogida de Setono",
+          "MIT"
+        ]
+      }
+    },
+    "yours": {
+      "tag": "¿Tu plugin?",
+      "title": "El próximo podría ser el tuyo",
+      "p": "Confía tu plugin de Sylius a OpenColibri: gana co‑mantenedores, CI y documentación compartidas, y deja de depender solo de ti.",
+      "cta": "Proponer un plugin →"
+    }
   },
   "principles": {
     "title": "Nuestros principios",
