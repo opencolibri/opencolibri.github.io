@@ -75,15 +75,16 @@
       "altAdmin": "Pagina de vitrină a administrării dev-kit, cu planul unei schimbări de antet",
       "alt": "Dev-kit-ul în terminal: un card pentru fiecare setare, cu planul schimbărilor alături"
     },
+    "packagesAll": "Toate depozitele pe GitHub ↗",
     "packagesTitle": "Componentele sale, utilizabile separat",
     "packages": [
       { "name": "starter-skeleton", "p": "Pornește un nou proiect Sylius, gata de dezvoltare, cu o singură comandă." },
       { "name": "starter-core", "p": "Nucleul: serviciul Docker Sylius, instalatorul și punctele de extensie ale celorlalte pachete." },
       { "name": "starter-plugins", "p": "Adaugă și elimină pluginuri Sylius, inclusiv configurația și migrările." },
       { "name": "starter-themes", "p": "21 de teme de magazin gata de folosit, în mod luminos și întunecat." },
-      { "name": "starter-import", "p": "Importă catalogul unui magazin existent, cu îmbogățire opțională prin AI." },
-      { "name": "starter-datasets", "p": "Cataloage demo gata de importat, inclusiv imaginile." },
-      { "name": "starter-menu", "p": "Ascunde elementele din meniul de administrare de care nu ai nevoie." },
+      { "name": "starter-dataset-builder", "p": "Construiește un catalog demo cu AI, dintr-o descriere sau dintr-un site existent." },
+      { "name": "starter-datasets", "p": "Cataloage demo gata de încărcat, inclusiv imaginile, fără AI și fără rețea." },
+      { "name": "starter-dev-kit", "p": "Descrie magazinul în starter.yaml și aplică doar diferențele, din panoul de administrare sau din terminal." },
       { "name": "starter-upsun", "p": "Configurează, verifică și publică o aplicație Sylius pe Upsun." }
     ]
   },
@@ -143,14 +144,16 @@
     "leadHtml": "Întreții un plugin, dezvolți un instrument sau vrei pur și simplu să ajuți? <b>Este loc și pentru tine.</b>",
     "ways": [
       { "html": "<b>Contribuie</b> la proiectele existente: issues, pull requests, documentație, traduceri." },
-      { "html": "<b>Propune un proiect</b>: încredințează pluginul sau instrumentul tău organizației, ca să fie întreținut împreună." },
+      { "html": "<a href=\"https://github.com/opencolibri/discussions/discussions/categories/ideas\" target=\"_blank\" rel=\"noopener\"><b>Propune un proiect</b></a>: încredințează pluginul sau instrumentul tău organizației, ca să fie întreținut împreună." },
       { "html": "<b>Devino partener</b>: compania ta se angajează să întrețină proiecte alături de ceilalți parteneri." }
     ],
     "ctaGithub": "OpenColibri pe GitHub ↗",
-    "ctaStarter": "Colibri Starter ↗",
+    "ctaGuide": "Ghid de contribuție ↗",
     "termPath": "~/opencolibri",
     "termLines": [
-      { "type": "cmd", "text": "gh repo fork opencolibri/starter" },
+      { "type": "cmd", "text": "gh repo list opencolibri" },
+      { "type": "dim", "text": "starter, sylius-mondial-relay-plugin, …" },
+      { "type": "cmd", "text": "gh repo fork opencolibri/sylius-mondial-relay-plugin" },
       { "type": "ok", "text": "fork creat" },
       { "type": "cmd", "text": "git switch -c fix/corectura-mea" },
       { "type": "dim", "text": "scrie cod, testează, documentează" },

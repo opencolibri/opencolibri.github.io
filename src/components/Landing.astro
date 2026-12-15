@@ -16,6 +16,7 @@ const starterSite = 'https://starter.opencolibri.org/';
 const starterDocs = 'https://starter.opencolibri.org/docs/';
 const starterRepo = `${org}/starter`;
 const devKitDocs = `${starterDocs}dev-kit/`;
+const contributing = `${org}/.github/blob/main/CONTRIBUTING.md`;
 const plugins = [
   { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
 ] as const;
@@ -169,6 +170,7 @@ const sections = [
         </li>
       ))}
     </ul>
+    <a href={org} target="_blank" rel="noopener" class="pkg-all">{t.projects.packagesAll}</a>
   </div>
 </section>
 
@@ -249,7 +251,7 @@ const sections = [
         </ul>
         <div class="found-cta">
           <a href={org} target="_blank" rel="noopener" class="btn btn-em">{t.contribute.ctaGithub}</a>
-          <a href={starterSite} target="_blank" rel="noopener" class="btn btn-light">{t.contribute.ctaStarter}</a>
+          <a href={contributing} target="_blank" rel="noopener" class="btn btn-light">{t.contribute.ctaGuide}</a>
         </div>
       </div>
 

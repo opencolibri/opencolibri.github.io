@@ -75,15 +75,16 @@
       "altAdmin": "The storefront page of the dev-kit admin, with the plan of a header change",
       "alt": "The dev-kit in the terminal: a card per setting, with the plan of the changes next to it"
     },
+    "packagesAll": "All the repositories on GitHub ↗",
     "packagesTitle": "Its building blocks, usable on their own",
     "packages": [
       { "name": "starter-skeleton", "p": "Starts a new Sylius project, ready to develop, in one command." },
       { "name": "starter-core", "p": "The core: Sylius Docker service, installer and the extension points of the other packages." },
       { "name": "starter-plugins", "p": "Adds and removes Sylius plugins, configuration and migrations included." },
       { "name": "starter-themes", "p": "21 ready-to-use storefront themes, in light and dark." },
-      { "name": "starter-import", "p": "Imports the catalog of an existing store, with optional AI enrichment." },
-      { "name": "starter-datasets", "p": "Demo catalogs ready to import, images included." },
-      { "name": "starter-menu", "p": "Hides the admin menu items you don't need." },
+      { "name": "starter-dataset-builder", "p": "Builds a demo catalog with AI, from a description or from an existing website." },
+      { "name": "starter-datasets", "p": "Demo catalogs ready to load, images included, without AI or network." },
+      { "name": "starter-dev-kit", "p": "Describes the shop in starter.yaml and applies only what differs, from an admin or the terminal." },
       { "name": "starter-upsun", "p": "Sets up, checks and deploys a Sylius application on Upsun." }
     ]
   },
@@ -143,14 +144,16 @@
     "leadHtml": "You maintain a plugin, build a tool, or simply want to help? <b>There is room for you.</b>",
     "ways": [
       { "html": "<b>Contribute</b> to existing projects: issues, pull requests, documentation, translations." },
-      { "html": "<b>Propose a project</b>: hand your plugin or tool over to the organization so that it is maintained together." },
+      { "html": "<a href=\"https://github.com/opencolibri/discussions/discussions/categories/ideas\" target=\"_blank\" rel=\"noopener\"><b>Propose a project</b></a>: hand your plugin or tool over to the organization so that it is maintained together." },
       { "html": "<b>Become a partner</b>: your company commits to maintaining projects alongside the other partners." }
     ],
     "ctaGithub": "OpenColibri on GitHub ↗",
-    "ctaStarter": "Colibri Starter ↗",
+    "ctaGuide": "Contributing guide ↗",
     "termPath": "~/opencolibri",
     "termLines": [
-      { "type": "cmd", "text": "gh repo fork opencolibri/starter" },
+      { "type": "cmd", "text": "gh repo list opencolibri" },
+      { "type": "dim", "text": "starter, sylius-mondial-relay-plugin, …" },
+      { "type": "cmd", "text": "gh repo fork opencolibri/sylius-mondial-relay-plugin" },
       { "type": "ok", "text": "fork created" },
       { "type": "cmd", "text": "git switch -c fix/my-fix" },
       { "type": "dim", "text": "code, test, document" },
