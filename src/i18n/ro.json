@@ -116,6 +116,8 @@
   "principles": {
     "title": "Principiile noastre",
     "intro": "Fiecare proiect găzduit de OpenColibri se angajează să respecte aceleași reguli.",
+    "manifesto": "Citește manifestul ↗",
+    "manifestoNote": "Ciornă în engleză, deschisă discuției.",
     "cards": [
       {
         "tag": "Deschis",
@@ -163,6 +165,7 @@
     ]
   },
   "footer": {
+    "manifesto": "Manifest ↗",
     "org": "OpenColibri",
     "resources": "Resurse"
   }

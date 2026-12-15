@@ -17,6 +17,7 @@ const starterDocs = 'https://starter.opencolibri.org/docs/';
 const starterRepo = `${org}/starter`;
 const devKitDocs = `${starterDocs}dev-kit/`;
 const contributing = `${org}/.github/blob/main/CONTRIBUTING.md`;
+const manifesto = `${org}/.github/blob/main/MANIFESTO.md`;
 const plugins = [
   { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
 ] as const;
@@ -229,6 +230,10 @@ const sections = [
         </div>
       ))}
     </div>
+    <p class="sov-more">
+      <a href={manifesto} target="_blank" rel="noopener">{t.principles.manifesto}</a>
+      <span>{t.principles.manifestoNote}</span>
+    </p>
   </div>
 </section>
 
@@ -290,6 +295,7 @@ const sections = [
         <div class="col">
           <h4>{t.footer.resources}</h4>
           <a href={org} target="_blank" rel="noopener">GitHub ↗</a>
+          <a href={manifesto} target="_blank" rel="noopener">{t.footer.manifesto}</a>
           <a href={starterSite} target="_blank" rel="noopener" class="hl">Colibri Starter ↗</a>
           <a href={starterDocs} target="_blank" rel="noopener">{t.projects.featured.docs}</a>
           <a href="https://sylius.com" target="_blank" rel="noopener">Sylius.com ↗</a>
