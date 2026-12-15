@@ -237,6 +237,10 @@ nav {
 .sov-card .tag { font-size: .68rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); display: block; margin-bottom: .9rem; }
 .sov-card h3 { font-size: clamp(1.3rem, 2vw, 1.55rem); margin-bottom: .7rem; }
 .sov-card p { color: var(--ink-soft); font-size: .97rem; line-height: 1.55; margin: 0; }
+.sov-more { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .8rem; margin: 1.6rem 0 0; }
+.sov-more a { color: var(--teal); font-weight: 600; text-decoration: none; }
+.sov-more a:hover { text-decoration: underline; }
+.sov-more span { color: var(--ink-soft); font-size: .93rem; }
 .sov-promise { margin-top: 1.2rem; border-radius: 16px; }
 
 
@@ -406,6 +410,25 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .plug-yours .tag { margin-bottom: .9rem; }
 .plug-cta { color: var(--teal); font-weight: 600; text-decoration: none; margin-top: auto; }
 .plug-cta:hover { text-decoration: underline; }
+
+/* ---- Manifesto page ---- */
+.manifesto { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(4rem, 9vw, 7rem); }
+.manifesto .wrap { max-width: calc(46rem + 2 * var(--pad)); }
+.manifesto-back { display: inline-block; color: var(--teal); font-weight: 600; text-decoration: none; margin-bottom: 1.6rem; }
+.manifesto-back:hover { text-decoration: underline; }
+.manifesto h1 { font-size: clamp(2.2rem, 5.4vw, 3.6rem); margin-bottom: 2rem; }
+.manifesto-body { font-size: 1.05rem; line-height: 1.7; }
+.manifesto-body h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); margin: 3rem 0 1rem; }
+.manifesto-body p, .manifesto-body li { color: var(--ink); }
+.manifesto-body a, .manifesto-source a { color: var(--teal); text-underline-offset: 3px; }
+.manifesto-body a:hover, .manifesto-source a:hover { color: var(--teal-2); }
+.manifesto-body blockquote { margin: 0 0 2rem; padding: 1rem 1.3rem; border-radius: 12px; background: var(--paper-2);
+    border: 1px solid var(--line); color: var(--ink-soft); }
+.manifesto-body blockquote p { color: inherit; margin: 0; }
+.manifesto-body ol { padding-left: 1.4rem; display: grid; gap: .9rem; }
+.manifesto-body li::marker { color: var(--teal); font-weight: 700; }
+.manifesto-body code, .manifesto-source code { font-family: var(--mono); font-size: .88em; background: var(--card); padding: .1em .4em; border-radius: 5px; }
+.manifesto-source { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .93rem; }
 
 /* ---- Partners ---- */
 

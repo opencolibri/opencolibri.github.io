@@ -116,6 +116,8 @@
   "principles": {
     "title": "Nuestros principios",
     "intro": "Cada proyecto alojado por OpenColibri se compromete con las mismas reglas.",
+    "manifesto": "Leer el manifiesto →",
+    "manifestoNote": "Borrador en inglés, abierto a debate.",
     "cards": [
       {
         "tag": "Abierto",
@@ -163,6 +165,7 @@
     ]
   },
   "footer": {
+    "manifesto": "Manifiesto",
     "org": "OpenColibri",
     "resources": "Recursos"
   }
