@@ -15,12 +15,12 @@ const asset = (path: string) => `${base}/${path.replace(/^\//, '')}`;
 const org = 'https://github.com/opencolibri';
 const starterSite = 'https://starter.opencolibri.org/';
 const starterDocs = 'https://starter.opencolibri.org/docs/';
-const starterRepo = `${org}/starter`;
-const devKitDocs = `${starterDocs}dev-kit/`;
 const contributing = `${org}/.github/blob/main/CONTRIBUTING.md`;
 const manifesto = `${base}/manifesto/`;
+const discussions = `${org}/discussions/discussions`;
 const plugins = [
   { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
+  { key: 'freeGift', repo: 'sylius-free-gift-plugin', package: 'opencolibri/sylius-free-gift-plugin' },
 ] as const;
 // Brand marks drawn with the text color.
 const socials = [
@@ -43,14 +43,15 @@ const socials = [
     path: 'M2 42h10L26 6H16ZM17.81 43.5h13.22L46.19 4.5H32.97ZM22.19 40.5l12.84-33h6.78l-12.84 33Z',
   },
 ];
+// This site speaks to merchants; developers and agencies go to the Colibri Starter website.
 const sections = [
   { id: 'why', label: t.nav.why },
-  { id: 'projects', label: t.nav.projects },
   { id: 'themes', label: t.nav.themes },
-  { id: 'plugins', label: t.nav.plugins },
-  { id: 'principles', label: t.nav.principles },
-  { id: 'contribute', label: t.nav.contribute },
+  { id: 'features', label: t.nav.features },
+  { id: 'team', label: t.nav.team },
+  { id: 'roadmap', label: t.nav.roadmap },
 ];
+const footerLinks = [...sections, { id: 'organization', label: t.nav.organization }];
 ---
 
 <div class="announce" role="note">
@@ -65,9 +66,9 @@ const sections = [
     <a href="#top" class="brand"><img src={asset('images/logo.svg')} alt="" width="36" height="32" class="brand-logo" />OpenColibri<span class="dot"></span></a>
     <div class="nav-links">
       {sections.map((s) => <a href={`#${s.id}`}>{s.label}</a>)}
+      <a href={starterSite} target="_blank" rel="noopener" class="nav-dev">{t.nav.developers}</a>
       <ThemeSwitcher t={t} />
-      <a href={org} target="_blank" rel="noopener" class="btn btn-ghost nav-github">{t.nav.github}</a>
-      <a href="#contribute" class="btn btn-primary nav-cta">{t.nav.cta}</a>
+      <a href="#themes" class="btn btn-primary nav-cta">{t.hero.cta}</a>
       <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label={t.nav.menu}>
         <span></span><span></span><span></span>
       </button>
@@ -76,8 +77,8 @@ const sections = [
   <div class="nav-panel" id="nav-panel" hidden>
     <div class="wrap">
       {sections.map((s) => <a href={`#${s.id}`}>{s.label}</a>)}
-      <a href={org} target="_blank" rel="noopener">{t.nav.github}</a>
-      <a href="#contribute" class="btn btn-primary">{t.nav.cta}</a>
+      <a href={starterSite} target="_blank" rel="noopener">{t.nav.developers}</a>
+      <a href="#themes" class="btn btn-primary">{t.hero.cta}</a>
     </div>
   </div>
 </nav>
@@ -104,8 +105,8 @@ const sections = [
       <h1>{t.hero.title}</h1>
       <p class="lead" set:html={t.hero.leadHtml} />
       <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">{t.hero.cta}</a>
-        <a href={org} target="_blank" rel="noopener" class="btn btn-ghost">{t.nav.github}</a>
+        <a href="#themes" class="btn btn-primary">{t.hero.cta}</a>
+        <a href={starterSite} target="_blank" rel="noopener" class="btn btn-ghost">{t.hero.ctaDev}</a>
       </div>
     </div>
 
@@ -131,85 +132,55 @@ const sections = [
 
     <div class="split">
       <div class="side own">
-        <h3>{t.why.sharedTitle}</h3>
+        <h3>{t.why.keepTitle}</h3>
         <ul class="plist">
-          {t.why.sharedItems.map((item) => (
+          {t.why.keepItems.map((item) => (
             <li><span class="mark">✓</span><span class="t">{item}</span></li>
           ))}
         </ul>
       </div>
-      <div class="side sub">
-        <h3>{t.why.aloneTitle}</h3>
+      <div class="side rent">
+        <h3>{t.why.chooseTitle}</h3>
         <ul class="plist">
-          {t.why.aloneItems.map((item) => (
-            <li><span class="mark">✕</span><span class="t">{item}</span></li>
+          {t.why.chooseItems.map((item) => (
+            <li><span class="mark">→</span><span class="t">{item}</span></li>
           ))}
         </ul>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="proj-sec" id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>{t.projects.title}</h2>
-      <p class="intro">{t.projects.intro}</p>
-    </div>
-
-    <article class="proj-feature">
-      <div>
-        <span class="tag">{t.projects.featured.tag}</span>
-        <h3>{t.projects.featured.title}</h3>
-        <p>{t.projects.featured.p}</p>
-      </div>
-      <div class="proj-links">
-        <a href={starterSite} target="_blank" rel="noopener" class="btn btn-em">{t.projects.featured.site}</a>
-        <a href={starterDocs} target="_blank" rel="noopener" class="btn btn-light">{t.projects.featured.docs}</a>
-        <a href={starterRepo} target="_blank" rel="noopener" class="btn btn-on-dark">GitHub ↗</a>
-      </div>
-    </article>
-
-    <a href={devKitDocs} target="_blank" rel="noopener" class="devkit">
-      <div class="devkit-visual">
-        <img class="devkit-admin" src={asset('images/dev-kit-storefront.webp')} alt={t.projects.devKit.altAdmin} width="1440" height="900" loading="lazy" />
-        <img class="devkit-term" src={asset('images/dev-kit-tui-overview.webp')} alt={t.projects.devKit.alt} width="1600" height="900" loading="lazy" />
-      </div>
-      <div class="devkit-copy">
-        <span class="tag">{t.projects.devKit.tag}</span>
-        <h3>{t.projects.devKit.title}</h3>
-        <p>{t.projects.devKit.p}</p>
-        <span class="devkit-cta">{t.projects.devKit.cta}</span>
-      </div>
-    </a>
-
-    <h3 class="pkg-title">{t.projects.packagesTitle}</h3>
-    <ul class="pkg-grid">
-      {t.projects.packages.map((pkg) => (
-        <li>
-          <a href={`${org}/${pkg.name}`} target="_blank" rel="noopener" class="pkg">
-            <span class="pkg-name">{pkg.name}</span>
-            <span class="pkg-desc">{pkg.p}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-    <a href={org} target="_blank" rel="noopener" class="pkg-all">{t.projects.packagesAll}</a>
   </div>
 </section>
 
 <Themes t={t} />
 
-<section class="plug-sec sec-muted" id="plugins">
+<section class="feat-sec sec-muted" id="features">
   <div class="wrap">
     <div class="section-head">
-      <h2>{t.plugins.title}</h2>
-      <p class="intro">{t.plugins.intro}</p>
+      <h2>{t.features.title}</h2>
+      <p class="intro">{t.features.intro}</p>
     </div>
 
+    <ul class="feat-grid">
+      {t.features.groups.map((group) => (
+        <li class="feat-card">
+          <span class="tag">{group.tag}</span>
+          <h3>{group.title}</h3>
+          <p>{group.p}</p>
+          <ul class="feat-items">
+            {group.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </li>
+      ))}
+    </ul>
+    <p class="feat-note">{t.features.note}</p>
+
+    <div class="plug-head-row">
+      <h3 class="plug-title">{t.features.ownTitle}</h3>
+      <p>{t.features.ownIntro}</p>
+    </div>
     <ul class="plug-grid">
       {plugins.map((plugin) => {
-        const copy = t.plugins.items[plugin.key];
+        const copy = t.features.plugins[plugin.key];
         return (
           <li class="plug">
             <div class="plug-head">
@@ -218,36 +189,72 @@ const sections = [
             </div>
             <h3>{copy.title}</h3>
             <p>{copy.p}</p>
-            <ul class="plug-meta">
-              {copy.meta.map((item) => <li>{item}</li>)}
-            </ul>
-            <code class="plug-install">composer require {plugin.package}</code>
+            <p class="plug-pkg"><span>{copy.name}</span> · <code>{plugin.package}</code></p>
             <div class="plug-links">
-              <a href={`${org}/${plugin.repo}`} target="_blank" rel="noopener" class="btn btn-primary">{t.plugins.docs}</a>
-              <a href={`https://packagist.org/packages/${plugin.package}`} target="_blank" rel="noopener" class="btn btn-ghost">Packagist ↗</a>
+              <a href={`${org}/${plugin.repo}`} target="_blank" rel="noopener" class="btn btn-primary">{t.features.docs}</a>
             </div>
           </li>
         );
       })}
-      <li class="plug plug-yours">
-        <span class="tag">{t.plugins.yours.tag}</span>
-        <h3>{t.plugins.yours.title}</h3>
-        <p>{t.plugins.yours.p}</p>
-        <a href="#contribute" class="plug-cta">{t.plugins.yours.cta}</a>
-      </li>
     </ul>
   </div>
 </section>
 
-<section class="sov-sec" id="principles">
+<section class="team-sec" id="team">
   <div class="wrap">
     <div class="section-head">
-      <h2>{t.principles.title}</h2>
-      <p class="intro">{t.principles.intro}</p>
+      <h2>{t.team.title}</h2>
+      <p class="intro">{t.team.intro}</p>
+    </div>
+
+    <div class="sov-grid team-grid">
+      {t.team.cards.map((card) => (
+        <div class="sov-card">
+          <span class="tag">{card.tag}</span>
+          <h3>{card.title}</h3>
+          <p>{card.p}</p>
+        </div>
+      ))}
+      <div class="sov-card team-yours">
+        <span class="tag">{t.team.yours.tag}</span>
+        <h3>{t.team.yours.title}</h3>
+        <p>{t.team.yours.p}</p>
+        <a href={`${discussions}/categories/general`} target="_blank" rel="noopener" class="btn btn-primary">{t.team.yours.cta}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="road-sec sec-muted" id="roadmap">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>{t.roadmap.title}</h2>
+      <p class="intro">{t.roadmap.intro}</p>
+    </div>
+
+    <ol class="road-grid">
+      {t.roadmap.steps.map((step, i) => (
+        <li class={`road-step road-${i}`}>
+          <span class="tag">{step.tag}</span>
+          <h3>{step.title}</h3>
+          <ul>
+            {step.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<section class="sov-sec" id="organization">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>{t.organization.title}</h2>
+      <p class="intro">{t.organization.intro}</p>
     </div>
 
     <div class="sov-grid">
-      {t.principles.cards.map((card) => (
+      {t.organization.cards.map((card) => (
         <div class="sov-card">
           <span class="tag">{card.tag}</span>
           <h3>{card.title}</h3>
@@ -256,51 +263,13 @@ const sections = [
       ))}
     </div>
     <p class="sov-more">
-      <a href={manifesto}>{t.principles.manifesto}</a>
-      <span>{t.principles.manifestoNote}</span>
+      <a href={manifesto}>{t.organization.manifesto}</a>
+      <span>{t.organization.manifestoNote}</span>
     </p>
-  </div>
-</section>
-
-<section class="found sec-dark" id="contribute">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>{t.contribute.title}</h2>
-    </div>
-
-    <div class="grid">
-      <div>
-        <p class="lead" set:html={t.contribute.leadHtml} />
-        <ul class="feats">
-          {t.contribute.ways.map((way) => (
-            <li>
-              <span class="k">-</span>
-              <span class="ft" set:html={way.html} />
-            </li>
-          ))}
-        </ul>
-        <div class="found-cta">
-          <a href={org} target="_blank" rel="noopener" class="btn btn-em">{t.contribute.ctaGithub}</a>
-          <a href={contributing} target="_blank" rel="noopener" class="btn btn-light">{t.contribute.ctaGuide}</a>
-        </div>
-      </div>
-
-      <div class="term" aria-hidden="true">
-        <div class="bar">
-          <i style="background:#1dcada"></i><i style="background:#1dcada"></i><i style="background:#1b3d42"></i>
-          <span class="p">{t.contribute.termPath}</span>
-        </div>
-        <div class="body">
-          {t.contribute.termLines.map((line, i) => (
-            <>
-              {i > 0 && line.type === 'cmd' && <br />}
-              <div class={line.type}>{line.text}</div>
-            </>
-          ))}
-          <br />
-          <div class="cmd"><span class="cursor"></span></div>
-        </div>
-      </div>
+    <div class="org-cta">
+      <a href={`${discussions}/categories/ideas`} target="_blank" rel="noopener" class="btn btn-primary">{t.organization.ctaPropose}</a>
+      <a href={contributing} target="_blank" rel="noopener" class="btn btn-ghost">{t.organization.ctaGuide}</a>
+      <a href={org} target="_blank" rel="noopener" class="btn btn-ghost">{t.organization.ctaGithub}</a>
     </div>
   </div>
 </section>
@@ -314,15 +283,15 @@ const sections = [
       </div>
       <div class="cols">
         <div class="col">
-          <h4>{t.footer.org}</h4>
-          {sections.map((s) => <a href={`#${s.id}`}>{s.label}</a>)}
+          <h4>{t.footer.site}</h4>
+          {footerLinks.map((s) => <a href={`#${s.id}`}>{s.label}</a>)}
+          <a href={manifesto}>{t.footer.manifesto}</a>
         </div>
         <div class="col">
-          <h4>{t.footer.resources}</h4>
-          <a href={org} target="_blank" rel="noopener">GitHub ↗</a>
-          <a href={manifesto}>{t.footer.manifesto}</a>
+          <h4>{t.footer.developers}</h4>
           <a href={starterSite} target="_blank" rel="noopener" class="hl">Colibri Starter ↗</a>
-          <a href={starterDocs} target="_blank" rel="noopener">{t.projects.featured.docs}</a>
+          <a href={starterDocs} target="_blank" rel="noopener">{t.footer.docs}</a>
+          <a href={org} target="_blank" rel="noopener">GitHub ↗</a>
           <a href="https://sylius.com" target="_blank" rel="noopener">Sylius.com ↗</a>
         </div>
         <div class="col">

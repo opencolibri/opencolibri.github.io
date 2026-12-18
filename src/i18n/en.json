@@ -2,11 +2,13 @@
   "locale": {
     "label": "English",
     "hreflang": "en",
-    "match": ["en"]
+    "match": [
+      "en"
+    ]
   },
   "meta": {
     "title": "OpenColibri · Open source e-commerce, maintained together",
-    "description": "OpenColibri hosts open source e-commerce plugins and tools maintained by the community and backed by partners from the Sylius and Symfony ecosystem."
+    "description": "Open source e-commerce you own: storefront themes, features and tools for Sylius, with no commission on your sales, maintained together by agencies and contributors."
   },
   "lang": {
     "label": "Language"
@@ -17,17 +19,16 @@
   },
   "announce": {
     "tag": "Community",
-    "textHtml": "Plugins, tools, themes: OpenColibri is built together. <a href=\"#contribute\">Join us</a>."
+    "textHtml": "Plugins, tools, themes: OpenColibri is built together. <a href=\"#organization\">Join us</a>."
   },
   "nav": {
     "why": "Why",
-    "projects": "Projects",
     "themes": "Themes",
-    "plugins": "Plugins",
-    "principles": "Principles",
-    "contribute": "Contribute",
-    "github": "GitHub ↗",
-    "cta": "Join",
+    "features": "Features",
+    "team": "Who we are",
+    "roadmap": "Roadmap",
+    "organization": "Organization",
+    "developers": "Developers ↗",
     "menu": "Menu",
     "theme": "Color scheme",
     "themeAuto": "Auto (system)",
@@ -35,58 +36,32 @@
     "themeDark": "Dark"
   },
   "hero": {
-    "title": "Open source e‑commerce, maintained together.",
-    "leadHtml": "OpenColibri hosts e‑commerce plugins and tools maintained by the community, around Sylius and Symfony. <strong>No project depends on a single person or a single company</strong>, so you can build on them with confidence.",
-    "cta": "Explore the projects",
-    "chips": ["MIT licence", "Shared maintenance", "Neutral organization"]
-  },
-  "why": {
-    "title": "Why maintain together",
-    "intro": "An e‑commerce plugin often rests on a single person or a single agency. When they move on, the stores that depend on it are left without updates.",
-    "aloneTitle": "A standalone plugin",
-    "aloneItems": [
-      "Maintained by a single person or a single company",
-      "Abandoned when its author's priorities change",
-      "Updates that follow client projects",
-      "Technical choices that depend on one player"
-    ],
-    "sharedTitle": "An OpenColibri project",
-    "sharedItems": [
-      "Maintained by several partners and contributors",
-      "Hosted by a neutral organization: it outlives any single maintainer",
-      "Under an open licence, free for anyone to use and change",
-      "Shared rules for quality, tests and documentation"
+    "title": "Your online shop, truly yours.",
+    "leadHtml": "OpenColibri brings together open source e‑commerce projects that several agencies and contributors maintain together, today for Sylius: storefront themes, features and tools. <strong>You pay no commission on your sales</strong>, and the shop, its data and its code stay yours.",
+    "cta": "See the themes",
+    "ctaDev": "I'm a developer or an agency ↗",
+    "chips": [
+      "No commission",
+      "No lock‑in",
+      "Open source"
     ]
   },
-  "projects": {
-    "title": "The projects",
-    "intro": "Colibri Starter is the first project of the organization. More plugins and tools will join it.",
-    "featured": {
-      "tag": "Flagship project",
-      "title": "Colibri Starter",
-      "p": "Creates a complete Sylius store in one command, then adds or removes plugins, themes and features as your needs change. The project stays standard: any Symfony team can take it over.",
-      "site": "Project website ↗",
-      "docs": "Documentation ↗"
-    },
-    "devKit": {
-      "tag": "New in Colibri Starter",
-      "title": "The dev-kit",
-      "p": "Describe your shop in a single file, starter.yaml: catalog, theme, languages, currencies, plugins. castor dev-kit:apply changes only what differs, after showing you the plan. Drive it from an admin or from the terminal.",
-      "cta": "Discover the dev-kit ↗",
-      "altAdmin": "The storefront page of the dev-kit admin, with the plan of a header change",
-      "alt": "The dev-kit in the terminal: a card per setting, with the plan of the changes next to it"
-    },
-    "packagesAll": "All the repositories on GitHub ↗",
-    "packagesTitle": "Its building blocks, usable on their own",
-    "packages": [
-      { "name": "starter-skeleton", "p": "Starts a new Sylius project, ready to develop, in one command." },
-      { "name": "starter-core", "p": "The core: Sylius Docker service, installer and the extension points of the other packages." },
-      { "name": "starter-plugins", "p": "Adds and removes Sylius plugins, configuration and migrations included." },
-      { "name": "starter-themes", "p": "21 ready-to-use storefront themes, in light and dark." },
-      { "name": "starter-dataset-builder", "p": "Builds a demo catalog with AI, from a description or from an existing website." },
-      { "name": "starter-datasets", "p": "Demo catalogs ready to load, images included, without AI or network." },
-      { "name": "starter-dev-kit", "p": "Describes the shop in starter.yaml and applies only what differs, from an admin or the terminal." },
-      { "name": "starter-upsun", "p": "Sets up, checks and deploys a Sylius application on Upsun." }
+  "why": {
+    "title": "Why own your shop",
+    "intro": "With OpenColibri, the shop is yours from day one, and the building blocks it rests on do not depend on a single agency.",
+    "keepTitle": "What stays yours",
+    "keepItems": [
+      "Maintained plugins, even when an agency moves on",
+      "Every sale, with no commission taken",
+      "Your code, your design and your customer data",
+      "Your catalogue, whatever theme or agency you pick"
+    ],
+    "chooseTitle": "What you choose",
+    "chooseItems": [
+      "Where it runs: your own servers, or the host your agency recommends",
+      "Hosting in Europe, in line with the GDPR",
+      "Your agency: any Symfony team can take over the shop",
+      "The features, added as your business grows"
     ]
   },
   "themes": {
@@ -103,8 +78,8 @@
         "p": "WCAG 2.1 AA contrast, checked on every theme."
       },
       {
-        "title": "One command",
-        "p": "Switch themes without touching your catalogue."
+        "title": "Switch anytime",
+        "p": "Change your theme without touching your catalogue."
       }
     ],
     "filtersLabel": "Kind of shop",
@@ -118,9 +93,9 @@
     },
     "darkMode": "Dark mode",
     "lightMode": "Light mode",
-    "more": "See the theme ↗",
-    "installHint": "Desktop, wide screen and mobile screenshots, light and dark:",
-    "all": "all the themes ↗",
+    "more": "See the shop ↗",
+    "all": "All the screenshots ↗",
+    "devHint": "Developers, one command:",
     "items": {
       "cellar": {
         "kind": "Wine merchant",
@@ -208,36 +183,157 @@
       }
     }
   },
-  "plugins": {
-    "title": "Sylius plugins",
-    "intro": "Plugins to install in any Sylius 2 store, with or without Colibri Starter. The first one has just joined the organization.",
-    "docs": "Documentation ↗",
-    "items": {
-      "mondialRelay": {
-        "tag": "Shipping",
-        "status": "Labels coming soon",
-        "title": "Mondial Relay",
-        "p": "Lets customers pick a Mondial Relay pickup point at checkout, the nearest ones first. It plugs into the Setono pickup point plugin, which shows the choice and stores it on the shipment.",
-        "meta": [
-          "Sylius 2",
-          "PHP 8.2+",
-          "Setono pickup point plugin",
-          "MIT"
+  "features": {
+    "title": "Everything a shop needs",
+    "intro": "Payment, delivery, invoices, content: each feature is added to your shop when you need it, without an app store or an extra subscription.",
+    "groups": [
+      {
+        "tag": "Payment",
+        "title": "Get paid your customers' way",
+        "p": "Cards, wallets and local payment methods, through the providers you already know.",
+        "items": [
+          "Stripe",
+          "PayPal",
+          "Mollie",
+          "Adyen"
+        ]
+      },
+      {
+        "tag": "Delivery",
+        "title": "Ship to the door or to a pickup point",
+        "p": "Customers pick their pickup point at checkout, and your orders go out to the carriers.",
+        "items": [
+          "Mondial Relay",
+          "Chronopost",
+          "Pickup points",
+          "Shipping export"
+        ]
+      },
+      {
+        "tag": "Orders",
+        "title": "A shorter checkout",
+        "p": "A one page checkout, invoices and refunds handled from the admin, European VAT applied correctly.",
+        "items": [
+          "One page checkout",
+          "Invoices",
+          "Refunds",
+          "EU VAT",
+          "Minimum order",
+          "Wishlist"
+        ]
+      },
+      {
+        "tag": "Catalogue and content",
+        "title": "A catalogue search engines can find",
+        "p": "Pages, SEO and a sitemap to be found, bundles and price breaks to sell more.",
+        "items": [
+          "CMS pages",
+          "SEO",
+          "Sitemap",
+          "Bundles",
+          "Price breaks",
+          "Product documents"
+        ]
+      },
+      {
+        "tag": "Trust",
+        "title": "Protect your customers and your admin",
+        "p": "GDPR tools for your customers, two‑factor sign-in for your team and spam kept out of your forms.",
+        "items": [
+          "GDPR",
+          "Two‑factor sign-in",
+          "Anti-spam"
+        ]
+      },
+      {
+        "tag": "International",
+        "title": "Sell beyond your borders",
+        "p": "Several languages, currencies and channels in the same shop, built into Sylius.",
+        "items": [
+          "Languages",
+          "Currencies",
+          "Channels"
         ]
       }
-    },
-    "yours": {
-      "tag": "Your plugin?",
-      "title": "The next one could be yours",
-      "p": "Hand your Sylius plugin over to OpenColibri: it gains co‑maintainers, shared CI and documentation, and no longer depends on you alone.",
-      "cta": "Propose a plugin →"
+    ],
+    "note": "Your developer adds or removes each feature with one command, and your data comes along.",
+    "ownTitle": "Maintained by OpenColibri",
+    "ownIntro": "Plugins the organization maintains itself, for any Sylius 2 shop.",
+    "docs": "Documentation ↗",
+    "plugins": {
+      "mondialRelay": {
+        "tag": "Delivery",
+        "status": "Labels coming soon",
+        "title": "Delivery to Mondial Relay pickup points",
+        "name": "Mondial Relay plugin",
+        "p": "Your customers choose the nearest pickup point at checkout, on a map or a list, and you see it on the order."
+      },
+      "freeGift": {
+        "tag": "Promotions",
+        "status": "New",
+        "title": "A free gift in the cart",
+        "name": "Free Gift plugin",
+        "p": "A free tote bag above €100, a free bracelet with every T-shirt: the gift goes into the cart by itself while the promotion applies, with the rules and coupons of your usual promotions."
+      }
     }
   },
-  "principles": {
-    "title": "Our principles",
-    "intro": "Every project hosted by OpenColibri commits to the same rules.",
-    "manifesto": "Read the manifesto →",
-    "manifestoNote": "Draft, open for discussion.",
+  "team": {
+    "title": "Who is behind OpenColibri",
+    "intro": "Agencies and developers from the Sylius and Symfony ecosystem, who build and maintain the projects together. No single company owns them.",
+    "cards": [
+      {
+        "tag": "Agencies",
+        "title": "Built so another agency can take over",
+        "p": "E‑commerce agencies maintain the projects alongside their clients' shops. The code, the rules and the documentation are shared, so if yours moves on, another one can pick up where it left off."
+      },
+      {
+        "tag": "Contributors",
+        "title": "Open to every developer",
+        "p": "Developers fix, translate, document and review every change, whatever their company. Anyone can check how a project is made."
+      }
+    ],
+    "yours": {
+      "tag": "Your company?",
+      "title": "Add your company",
+      "p": "You build shops with Sylius or Symfony? Commit to maintaining the projects with the other agencies and get listed here.",
+      "cta": "Add your company ↗"
+    }
+  },
+  "roadmap": {
+    "title": "Where we are going",
+    "intro": "An open source alternative to hosted platforms for independent merchants, backed by agencies that can each take over any shop.",
+    "steps": [
+      {
+        "tag": "Available",
+        "title": "Today",
+        "items": [
+          "A complete Sylius shop, ready in one command",
+          "21 storefront themes, light and dark",
+          "Delivery to Mondial Relay pickup points"
+        ]
+      },
+      {
+        "tag": "In progress",
+        "title": "Next",
+        "items": [
+          "Mondial Relay shipping labels",
+          "More plugins handed over to the organization"
+        ]
+      },
+      {
+        "tag": "Ambition",
+        "title": "Tomorrow",
+        "items": [
+          "A network of agencies that can take over any shop",
+          "Every feature a merchant expects, maintained together",
+          "Rules shared in the open, decided together"
+        ]
+      }
+    ]
+  },
+  "organization": {
+    "title": "An open organization",
+    "intro": "The projects belong to OpenColibri rather than to a single company, and every one of them follows the same rules.",
     "cards": [
       {
         "tag": "Open",
@@ -259,35 +355,18 @@
         "title": "Shared standards",
         "p": "Tests, continuous integration, documentation and accessibility: every project follows the same rules before it is released."
       }
-    ]
-  },
-  "contribute": {
-    "title": "Join OpenColibri",
-    "leadHtml": "You maintain a plugin, build a tool, or simply want to help? <b>There is room for you.</b>",
-    "ways": [
-      { "html": "<b>Contribute</b> to existing projects: issues, pull requests, documentation, translations." },
-      { "html": "<a href=\"https://github.com/opencolibri/discussions/discussions/categories/ideas\" target=\"_blank\" rel=\"noopener\"><b>Propose a project</b></a>: hand your plugin or tool over to the organization so that it is maintained together." },
-      { "html": "<b>Become a partner</b>: your company commits to maintaining projects alongside the other partners." }
     ],
-    "ctaGithub": "OpenColibri on GitHub ↗",
+    "manifesto": "Read the manifesto →",
+    "manifestoNote": "Draft, open for discussion.",
+    "ctaPropose": "Propose a project ↗",
     "ctaGuide": "Contributing guide ↗",
-    "termPath": "~/opencolibri",
-    "termLines": [
-      { "type": "cmd", "text": "gh repo list opencolibri" },
-      { "type": "dim", "text": "starter, sylius-mondial-relay-plugin, …" },
-      { "type": "cmd", "text": "gh repo fork opencolibri/sylius-mondial-relay-plugin" },
-      { "type": "ok", "text": "fork created" },
-      { "type": "cmd", "text": "git switch -c fix/my-fix" },
-      { "type": "dim", "text": "code, test, document" },
-      { "type": "cmd", "text": "gh pr create" },
-      { "type": "ok", "text": "pull request opened" },
-      { "type": "dim", "text": "reviewed by the maintainers" }
-    ]
+    "ctaGithub": "OpenColibri on GitHub ↗"
   },
   "footer": {
+    "site": "OpenColibri",
     "manifesto": "Manifesto",
-    "org": "OpenColibri",
-    "resources": "Resources",
+    "developers": "Developers",
+    "docs": "Documentation ↗",
     "follow": "Follow us"
   }
 }
