@@ -2,11 +2,13 @@
   "locale": {
     "label": "Română",
     "hreflang": "ro",
-    "match": ["ro"]
+    "match": [
+      "ro"
+    ]
   },
   "meta": {
     "title": "OpenColibri · E-commerce open source, întreținut împreună",
-    "description": "OpenColibri găzduiește pluginuri și instrumente e-commerce open source, întreținute de comunitate și susținute de parteneri din ecosistemul Sylius și Symfony."
+    "description": "E-commerce open source care îți aparține: teme de magazin, funcționalități și unelte pentru Sylius, fără comision din vânzări, întreținute împreună de agenții și contributori."
   },
   "lang": {
     "label": "Limba"
@@ -17,17 +19,16 @@
   },
   "announce": {
     "tag": "Comunitate",
-    "textHtml": "Pluginuri, instrumente, teme: OpenColibri se construiește împreună. <a href=\"#contribute\">Alătură-te</a>."
+    "textHtml": "Pluginuri, instrumente, teme: OpenColibri se construiește împreună. <a href=\"#organization\">Alătură-te</a>."
   },
   "nav": {
     "why": "De ce",
-    "projects": "Proiecte",
     "themes": "Teme",
-    "plugins": "Pluginuri",
-    "principles": "Principii",
-    "contribute": "Contribuie",
-    "github": "GitHub ↗",
-    "cta": "Alătură-te",
+    "features": "Funcționalități",
+    "team": "Cine suntem",
+    "roadmap": "Foaie de parcurs",
+    "organization": "Organizație",
+    "developers": "Dezvoltatori ↗",
     "menu": "Meniu",
     "theme": "Temă",
     "themeAuto": "Automat (sistem)",
@@ -35,58 +36,32 @@
     "themeDark": "Întunecată"
   },
   "hero": {
-    "title": "E‑commerce open source, întreținut împreună.",
-    "leadHtml": "OpenColibri găzduiește pluginuri și instrumente e‑commerce întreținute de comunitate, în jurul Sylius și Symfony. <strong>Niciun proiect nu depinde de o singură persoană sau de o singură companie</strong>, așa că poți construi pe ele cu încredere.",
-    "cta": "Descoperă proiectele",
-    "chips": ["Licență MIT", "Întreținere comună", "Organizație neutră"]
-  },
-  "why": {
-    "title": "De ce să întreținem împreună",
-    "intro": "Un plugin e‑commerce depinde adesea de o singură persoană sau de o singură agenție. Când aceasta trece la altceva, magazinele care depind de el rămân fără actualizări.",
-    "aloneTitle": "Un plugin izolat",
-    "aloneItems": [
-      "Întreținut de o singură persoană sau o singură companie",
-      "Abandonat când autorul își schimbă prioritățile",
-      "Actualizări în ritmul proiectelor pentru clienți",
-      "Decizii tehnice care depind de un singur actor"
-    ],
-    "sharedTitle": "Un proiect OpenColibri",
-    "sharedItems": [
-      "Întreținut de mai mulți parteneri și contribuitori",
-      "Găzduit de o organizație neutră: supraviețuiește plecării unui maintainer",
-      "Sub licență liberă, pe care oricine o poate folosi și modifica",
-      "Reguli comune de calitate, teste și documentație"
+    "title": "Magazinul tău online, cu adevărat al tău.",
+    "leadHtml": "OpenColibri reunește proiecte de e‑commerce open source pe care mai multe agenții și contributori le întrețin împreună, deocamdată pentru Sylius: teme de magazin, funcționalități și unelte. <strong>Nu plătești niciun comision din vânzări</strong>, iar magazinul, datele și codul lui rămân ale tale.",
+    "cta": "Vezi temele",
+    "ctaDev": "Sunt dezvoltator sau agenție ↗",
+    "chips": [
+      "Fără comision",
+      "Fără dependență",
+      "Open source"
     ]
   },
-  "projects": {
-    "title": "Proiectele",
-    "intro": "Colibri Starter este primul proiect al organizației. Alte pluginuri și instrumente i se vor alătura.",
-    "featured": {
-      "tag": "Proiect principal",
-      "title": "Colibri Starter",
-      "p": "Creează un magazin Sylius complet cu o singură comandă, apoi adaugă sau elimină pluginuri, teme și funcționalități după nevoi. Proiectul rămâne standard: orice echipă Symfony îl poate prelua.",
-      "site": "Site-ul proiectului ↗",
-      "docs": "Documentație ↗"
-    },
-    "devKit": {
-      "tag": "Nou în Colibri Starter",
-      "title": "Dev-kit-ul",
-      "p": "Descrie-ți magazinul într-un singur fișier, starter.yaml: catalog, temă, limbi, monede, plugin-uri. castor dev-kit:apply schimbă doar ce diferă, după ce îți arată planul. Îl controlezi dintr-o interfață de administrare sau din terminal.",
-      "cta": "Descoperă dev-kit-ul ↗",
-      "altAdmin": "Pagina de vitrină a administrării dev-kit, cu planul unei schimbări de antet",
-      "alt": "Dev-kit-ul în terminal: un card pentru fiecare setare, cu planul schimbărilor alături"
-    },
-    "packagesAll": "Toate depozitele pe GitHub ↗",
-    "packagesTitle": "Componentele sale, utilizabile separat",
-    "packages": [
-      { "name": "starter-skeleton", "p": "Pornește un nou proiect Sylius, gata de dezvoltare, cu o singură comandă." },
-      { "name": "starter-core", "p": "Nucleul: serviciul Docker Sylius, instalatorul și punctele de extensie ale celorlalte pachete." },
-      { "name": "starter-plugins", "p": "Adaugă și elimină pluginuri Sylius, inclusiv configurația și migrările." },
-      { "name": "starter-themes", "p": "21 de teme de magazin gata de folosit, în mod luminos și întunecat." },
-      { "name": "starter-dataset-builder", "p": "Construiește un catalog demo cu AI, dintr-o descriere sau dintr-un site existent." },
-      { "name": "starter-datasets", "p": "Cataloage demo gata de încărcat, inclusiv imaginile, fără AI și fără rețea." },
-      { "name": "starter-dev-kit", "p": "Descrie magazinul în starter.yaml și aplică doar diferențele, din panoul de administrare sau din terminal." },
-      { "name": "starter-upsun", "p": "Configurează, verifică și publică o aplicație Sylius pe Upsun." }
+  "why": {
+    "title": "De ce să-ți deții magazinul",
+    "intro": "Cu OpenColibri, magazinul e al tău din prima zi, iar componentele pe care se sprijină nu depind de o singură agenție.",
+    "keepTitle": "Ce rămâne al tău",
+    "keepItems": [
+      "Pluginuri întreținute, chiar dacă o agenție pleacă",
+      "Fiecare vânzare, fără comision",
+      "Codul, designul și datele clienților tăi",
+      "Catalogul tău, oricare ar fi tema sau agenția aleasă"
+    ],
+    "chooseTitle": "Ce alegi tu",
+    "chooseItems": [
+      "Unde rulează: pe serverele tale sau la furnizorul de găzduire recomandat de agenție",
+      "Găzduire în Europa, conformă GDPR",
+      "Agenția ta: orice echipă Symfony poate prelua magazinul",
+      "Funcționalitățile, adăugate pe măsură ce afacerea crește"
     ]
   },
   "themes": {
@@ -103,8 +78,8 @@
         "p": "Contrast WCAG 2.1 AA, verificat pe fiecare temă."
       },
       {
-        "title": "O singură comandă",
-        "p": "Schimbă tema fără să atingi catalogul."
+        "title": "Schimbi oricând",
+        "p": "Schimbi tema fără să atingi catalogul."
       }
     ],
     "filtersLabel": "Tipul magazinului",
@@ -118,9 +93,9 @@
     },
     "darkMode": "Mod întunecat",
     "lightMode": "Mod luminos",
-    "more": "Vezi tema ↗",
-    "installHint": "Capturi pe desktop, ecran lat și mobil, luminos și întunecat:",
-    "all": "toate temele ↗",
+    "more": "Vezi magazinul ↗",
+    "all": "Toate capturile ↗",
+    "devHint": "Dezvoltatori, o comandă:",
     "items": {
       "cellar": {
         "kind": "Vinotecă",
@@ -208,36 +183,157 @@
       }
     }
   },
-  "plugins": {
-    "title": "Pluginuri Sylius",
-    "intro": "Pluginuri de instalat în orice magazin Sylius 2, cu sau fără Colibri Starter. Primul tocmai s-a alăturat organizației.",
+  "features": {
+    "title": "Tot ce îi trebuie unui magazin",
+    "intro": "Plată, livrare, facturi, conținut: fiecare funcționalitate se adaugă în magazin când ai nevoie de ea, fără magazin de aplicații sau abonament suplimentar.",
+    "groups": [
+      {
+        "tag": "Plată",
+        "title": "Încasează cum plătesc clienții tăi",
+        "p": "Carduri, portofele și metode de plată locale, prin furnizorii pe care îi cunoști deja.",
+        "items": [
+          "Stripe",
+          "PayPal",
+          "Mollie",
+          "Adyen"
+        ]
+      },
+      {
+        "tag": "Livrare",
+        "title": "La domiciliu sau la punct de ridicare",
+        "p": "Clientul își alege punctul de ridicare la comandă, iar comenzile pleacă la curieri.",
+        "items": [
+          "Mondial Relay",
+          "Chronopost",
+          "Puncte de ridicare",
+          "Export livrări"
+        ]
+      },
+      {
+        "tag": "Comenzi",
+        "title": "O comandă mai scurtă",
+        "p": "Comandă pe o singură pagină, facturi și rambursări din panou, TVA european aplicat corect.",
+        "items": [
+          "Comandă pe o pagină",
+          "Facturi",
+          "Rambursări",
+          "TVA european",
+          "Comandă minimă",
+          "Listă de dorințe"
+        ]
+      },
+      {
+        "tag": "Catalog și conținut",
+        "title": "Un catalog ușor de găsit în căutări",
+        "p": "Pagini, SEO și sitemap ca să fii găsit, pachete și prețuri pe cantitate ca să vinzi mai mult.",
+        "items": [
+          "Pagini CMS",
+          "SEO",
+          "Sitemap",
+          "Pachete",
+          "Prețuri pe cantitate",
+          "Documente produs"
+        ]
+      },
+      {
+        "tag": "Încredere",
+        "title": "Protejează-ți clienții și panoul",
+        "p": "Unelte GDPR pentru clienți, autentificare în doi pași pentru echipă și fără spam în formulare.",
+        "items": [
+          "GDPR",
+          "Autentificare în doi pași",
+          "Anti-spam"
+        ]
+      },
+      {
+        "tag": "Internațional",
+        "title": "Vinde dincolo de granițe",
+        "p": "Mai multe limbi, monede și canale în același magazin, incluse în Sylius.",
+        "items": [
+          "Limbi",
+          "Monede",
+          "Canale"
+        ]
+      }
+    ],
+    "note": "Dezvoltatorul tău adaugă sau elimină fiecare funcționalitate cu o comandă, iar datele rămân.",
+    "ownTitle": "Întreținute de OpenColibri",
+    "ownIntro": "Pluginuri pe care organizația le întreține ea însăși, pentru orice magazin Sylius 2.",
     "docs": "Documentație ↗",
-    "items": {
+    "plugins": {
       "mondialRelay": {
         "tag": "Livrare",
         "status": "Etichete în curând",
-        "title": "Mondial Relay",
-        "p": "Clientul alege un punct de ridicare Mondial Relay la finalizarea comenzii, cele mai apropiate primele. Se bazează pe pluginul de puncte de ridicare Setono, care afișează alegerea și o salvează pe expediere.",
-        "meta": [
-          "Sylius 2",
-          "PHP 8.2+",
-          "Pluginul de puncte de ridicare Setono",
-          "MIT"
-        ]
+        "title": "Livrare la punctele Mondial Relay",
+        "name": "Pluginul Mondial Relay",
+        "p": "Clienții aleg cel mai apropiat punct de ridicare la comandă, pe hartă sau într-o listă, iar tu îl vezi pe comandă."
+      },
+      "freeGift": {
+        "tag": "Promoții",
+        "status": "Nou",
+        "title": "Un cadou gratuit în coș",
+        "name": "Pluginul Free Gift",
+        "p": "O sacoșă gratuită de la 100 €, o brățară la fiecare tricou: cadoul intră singur în coș cât timp promoția se aplică, cu regulile și cupoanele promoțiilor tale obișnuite."
       }
-    },
-    "yours": {
-      "tag": "Pluginul tău?",
-      "title": "Următorul ar putea fi al tău",
-      "p": "Încredințează pluginul tău Sylius către OpenColibri: primește co‑mentenanți, CI și documentație comune și nu mai depinde doar de tine.",
-      "cta": "Propune un plugin →"
     }
   },
-  "principles": {
-    "title": "Principiile noastre",
-    "intro": "Fiecare proiect găzduit de OpenColibri se angajează să respecte aceleași reguli.",
-    "manifesto": "Citește manifestul →",
-    "manifestoNote": "Ciornă în engleză, deschisă discuției.",
+  "team": {
+    "title": "Cine se află în spatele OpenColibri",
+    "intro": "Agenții și dezvoltatori din ecosistemul Sylius și Symfony, care construiesc și întrețin proiectele împreună. Nicio companie nu le deține singură.",
+    "cards": [
+      {
+        "tag": "Agenții",
+        "title": "Experți care îți pot prelua magazinul",
+        "p": "Agenții de e‑commerce întrețin proiectele alături de magazinele clienților lor. Dacă a ta se retrage, alta preia ștafeta."
+      },
+      {
+        "tag": "Contributori",
+        "title": "Dezvoltatori din multe companii",
+        "p": "Dezvoltatori corectează, traduc, documentează și verifică fiecare schimbare. Oricine poate vedea cum e făcut un proiect."
+      }
+    ],
+    "yours": {
+      "tag": "Compania ta?",
+      "title": "Adaugă-ți compania",
+      "p": "Construiești magazine cu Sylius sau Symfony? Angajează-te să întreții proiectele alături de celelalte agenții și apari aici.",
+      "cta": "Adaugă compania mea ↗"
+    }
+  },
+  "roadmap": {
+    "title": "Încotro mergem",
+    "intro": "O alternativă open source la platformele găzduite pentru comercianții independenți, susținută de agenții care pot prelua oricare magazin.",
+    "steps": [
+      {
+        "tag": "Disponibil",
+        "title": "Azi",
+        "items": [
+          "Un magazin Sylius complet, gata cu o comandă",
+          "21 de teme de magazin, deschise și întunecate",
+          "Livrare la punctele Mondial Relay"
+        ]
+      },
+      {
+        "tag": "În lucru",
+        "title": "Urmează",
+        "items": [
+          "Etichete de expediere Mondial Relay",
+          "Mai multe pluginuri încredințate organizației"
+        ]
+      },
+      {
+        "tag": "Ambiție",
+        "title": "Mâine",
+        "items": [
+          "O rețea de agenții care poate prelua orice magazin",
+          "Toate funcționalitățile pe care le așteaptă un comerciant, întreținute împreună",
+          "Reguli comune, publice și decise împreună"
+        ]
+      }
+    ]
+  },
+  "organization": {
+    "title": "O organizație deschisă",
+    "intro": "Proiectele aparțin OpenColibri și nu unei singure companii, iar toate urmează aceleași reguli.",
     "cards": [
       {
         "tag": "Deschis",
@@ -259,35 +355,18 @@
         "title": "Standarde comune",
         "p": "Teste, integrare continuă, documentație și accesibilitate: fiecare proiect urmează aceleași reguli înainte de a fi publicat."
       }
-    ]
-  },
-  "contribute": {
-    "title": "Alătură-te OpenColibri",
-    "leadHtml": "Întreții un plugin, dezvolți un instrument sau vrei pur și simplu să ajuți? <b>Este loc și pentru tine.</b>",
-    "ways": [
-      { "html": "<b>Contribuie</b> la proiectele existente: issues, pull requests, documentație, traduceri." },
-      { "html": "<a href=\"https://github.com/opencolibri/discussions/discussions/categories/ideas\" target=\"_blank\" rel=\"noopener\"><b>Propune un proiect</b></a>: încredințează pluginul sau instrumentul tău organizației, ca să fie întreținut împreună." },
-      { "html": "<b>Devino partener</b>: compania ta se angajează să întrețină proiecte alături de ceilalți parteneri." }
     ],
-    "ctaGithub": "OpenColibri pe GitHub ↗",
+    "manifesto": "Citește manifestul →",
+    "manifestoNote": "Ciornă în engleză, deschisă discuției.",
+    "ctaPropose": "Propune un proiect ↗",
     "ctaGuide": "Ghid de contribuție ↗",
-    "termPath": "~/opencolibri",
-    "termLines": [
-      { "type": "cmd", "text": "gh repo list opencolibri" },
-      { "type": "dim", "text": "starter, sylius-mondial-relay-plugin, …" },
-      { "type": "cmd", "text": "gh repo fork opencolibri/sylius-mondial-relay-plugin" },
-      { "type": "ok", "text": "fork creat" },
-      { "type": "cmd", "text": "git switch -c fix/corectura-mea" },
-      { "type": "dim", "text": "scrie cod, testează, documentează" },
-      { "type": "cmd", "text": "gh pr create" },
-      { "type": "ok", "text": "pull request deschis" },
-      { "type": "dim", "text": "revizuit de maintaineri" }
-    ]
+    "ctaGithub": "OpenColibri pe GitHub ↗"
   },
   "footer": {
+    "site": "OpenColibri",
     "manifesto": "Manifest",
-    "org": "OpenColibri",
-    "resources": "Resurse",
+    "developers": "Dezvoltatori",
+    "docs": "Documentație ↗",
     "follow": "Urmărește-ne"
   }
 }
