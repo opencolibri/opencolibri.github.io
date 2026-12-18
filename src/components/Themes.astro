@@ -1,0 +1,142 @@
+---
+import { Image } from 'astro:assets';
+import type { Translations } from '../i18n/utils';
+
+interface Props {
+  t: Translations;
+}
+
+const { t } = Astro.props;
+
+// The storefront themes of Colibri Starter. Their thumbnails (the first screen of the homepage, 480x300, refreshed in
+// opencolibri/starter by `castor docs:screenshots`) are downloaded at build time and served from this site.
+const previews = 'https://raw.githubusercontent.com/opencolibri/starter/main/src/Themes/previews';
+const docs = 'https://starter.opencolibri.org/docs/themes/';
+
+// Kinds of shop mixed on purpose, so the first rows show the range.
+const themes = [
+  { slug: 'cellar', name: 'Cellar', category: 'food' },
+  { slug: 'arena', name: 'Arena', category: 'culture' },
+  { slug: 'paws', name: 'Paws', category: 'home' },
+  { slug: 'roastery', name: 'Roastery', category: 'food' },
+  { slug: 'tech', name: 'Tech', category: 'gear' },
+  { slug: 'bloom', name: 'Bloom', category: 'home' },
+  { slug: 'groove', name: 'Groove', category: 'culture' },
+  { slug: 'summit', name: 'Summit', category: 'gear' },
+  { slug: 'teahouse', name: 'Teahouse', category: 'food' },
+  { slug: 'lagoon', name: 'Lagoon', category: 'general' },
+  { slug: 'hearth', name: 'Hearth', category: 'home' },
+  { slug: 'drive', name: 'Drive', category: 'food' },
+  { slug: 'torque', name: 'Torque', category: 'gear' },
+  { slug: 'culture', name: 'Culture', category: 'culture' },
+  { slug: 'aurora', name: 'Aurora', category: 'general' },
+  { slug: 'depot', name: 'Depot', category: 'gear' },
+  { slug: 'canvas', name: 'Canvas', category: 'general' },
+  { slug: 'retro_gaming', name: 'Retro Gaming', category: 'culture' },
+  { slug: 'blush', name: 'Blush', category: 'general' },
+  { slug: 'volt', name: 'Volt', category: 'general' },
+  { slug: 'prompt', name: 'Prompt', category: 'general' },
+] as const;
+
+type Category = (typeof themes)[number]['category'];
+const categories: ('all' | Category)[] = ['all', 'general', 'food', 'gear', 'home', 'culture'];
+const countOf = (category: 'all' | Category) =>
+  category === 'all' ? themes.length : themes.filter((theme) => theme.category === category).length;
+const titleHtml = t.themes.titleHtml.replace('{count}', String(themes.length));
+const first = themes[0].slug;
+---
+
+<section class="themes-sec" id="themes">
+  <div class="wrap">
+    <div class="themes-head">
+      <div class="section-head">
+        <span class="tag">{t.themes.tag}</span>
+        <h2 set:html={titleHtml} />
+        <p class="intro">{t.themes.intro}</p>
+      </div>
+      <ul class="theme-proofs">
+        {t.themes.proofs.map((proof, i) => (
+          <li>
+            <span class={`ic ic-${i}`} aria-hidden="true">{i === 1 ? 'AA' : i === 2 ? '$_' : ''}</span>
+            <span><b>{proof.title}</b>{proof.p}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="theme-filters" role="group" aria-label={t.themes.filtersLabel} hidden>
+      {categories.map((category) => (
+        <button type="button" data-category={category} aria-pressed={category === 'all' ? 'true' : 'false'}>
+          {t.themes.categories[category]}<span class="n">{countOf(category)}</span>
+        </button>
+      ))}
+    </div>
+
+    <ul class="theme-grid">
+      {themes.map((theme) => {
+        const copy = t.themes.items[theme.slug];
+        return (
+          <li data-category={theme.category}>
+            <a class="theme-card" href={`${docs}${theme.slug}/`} target="_blank" rel="noopener" data-theme-slug={theme.slug}>
+              <div class="shot">
+                <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>{theme.slug.replace('_', '-')}.shop</span></div>
+                <div class="shot-view">
+                  <Image class="shot-light" src={`${previews}/${theme.slug}-light.webp`} alt="" width={480} height={300} loading="lazy" />
+                  <Image class="shot-dark" src={`${previews}/${theme.slug}-dark.webp`} alt="" width={480} height={300} loading="lazy" />
+                  <span class="shot-edge" aria-hidden="true"></span>
+                  <span class="shot-pill" aria-hidden="true">
+                    <span class="pill-dark">{t.themes.darkMode}</span><span class="pill-light">{t.themes.lightMode}</span>
+                  </span>
+                </div>
+              </div>
+              <div class="theme-meta">
+                <div class="theme-row"><h3>{theme.name}</h3><span class="kind">{copy.kind}</span></div>
+                <p>{copy.p}</p>
+                <span class="theme-more">{t.themes.more}</span>
+              </div>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+
+    <div class="theme-install">
+      <code>castor sylius:theme:setup <span class="theme-install-name">{first}</span></code>
+      <p>{t.themes.installHint} <a href={docs} target="_blank" rel="noopener">{t.themes.all}</a></p>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Filters need JavaScript: without it they stay hidden and every theme shows.
+  const filters = document.querySelector<HTMLElement>('.theme-filters');
+  const cards = document.querySelectorAll<HTMLLIElement>('.theme-grid > li');
+  if (filters) {
+    filters.hidden = false;
+    filters.addEventListener('click', (event) => {
+      const button = (event.target as HTMLElement).closest<HTMLButtonElement>('button');
+      if (!button) return;
+      const category = button.dataset.category;
+      filters.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+      cards.forEach((card) => {
+        card.hidden = category !== 'all' && card.dataset.category !== category;
+      });
+    });
+  }
+
+  // The install command follows the card under the pointer or the focus.
+  const name = document.querySelector<HTMLElement>('.theme-install-name');
+  const grid = document.querySelector<HTMLElement>('.theme-grid');
+  if (name && grid) {
+    const show = (event: Event) => {
+      const slug = (event.target as HTMLElement).closest<HTMLElement>('.theme-card')?.dataset.themeSlug;
+      if (!slug || name.textContent === slug) return;
+      name.textContent = slug;
+      name.classList.remove('flash');
+      void name.offsetWidth;
+      name.classList.add('flash');
+    };
+    grid.addEventListener('mouseover', show);
+    grid.addEventListener('focusin', show);
+  }
+</script>

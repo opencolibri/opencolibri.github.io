@@ -1,6 +1,7 @@
 ---
 import LangSwitcher from './LangSwitcher.astro';
 import ThemeSwitcher from './ThemeSwitcher.astro';
+import Themes from './Themes.astro';
 import type { Locale, Translations } from '../i18n/utils';
 
 interface Props {
@@ -45,6 +46,7 @@ const socials = [
 const sections = [
   { id: 'why', label: t.nav.why },
   { id: 'projects', label: t.nav.projects },
+  { id: 'themes', label: t.nav.themes },
   { id: 'plugins', label: t.nav.plugins },
   { id: 'principles', label: t.nav.principles },
   { id: 'contribute', label: t.nav.contribute },
@@ -195,6 +197,8 @@ const sections = [
     <a href={org} target="_blank" rel="noopener" class="pkg-all">{t.projects.packagesAll}</a>
   </div>
 </section>
+
+<Themes t={t} />
 
 <section class="plug-sec sec-muted" id="plugins">
   <div class="wrap">

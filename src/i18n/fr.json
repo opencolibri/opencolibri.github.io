@@ -22,6 +22,7 @@
   "nav": {
     "why": "Pourquoi",
     "projects": "Projets",
+    "themes": "Thèmes",
     "plugins": "Plugins",
     "principles": "Principes",
     "contribute": "Contribuer",
@@ -87,6 +88,125 @@
       { "name": "starter-dev-kit", "p": "Décrit la boutique dans starter.yaml et n'applique que ce qui diffère, depuis un back-office ou le terminal." },
       { "name": "starter-upsun", "p": "Configure, vérifie et déploie une application Sylius sur Upsun." }
     ]
+  },
+  "themes": {
+    "tag": "Colibri Starter · Thèmes",
+    "titleHtml": "<span class=\"count\">{count} boutiques</span> prêtes à vendre.",
+    "intro": "Vin, café, animaux, high-tech, jeux vidéo… Chaque thème a sa typographie, sa page d'accueil et son ton. Choisissez celui de votre métier : il s'installe en une commande et reste le vôtre.",
+    "proofs": [
+      {
+        "title": "Clair et sombre",
+        "p": "Le visiteur choisit, chaque thème soigne les deux."
+      },
+      {
+        "title": "Lisible par tous",
+        "p": "Contrastes conformes WCAG 2.1 AA, vérifiés sur chaque thème."
+      },
+      {
+        "title": "Une commande",
+        "p": "Changez de thème sans toucher au catalogue."
+      }
+    ],
+    "filtersLabel": "Type de boutique",
+    "categories": {
+      "all": "Tous",
+      "general": "Polyvalents",
+      "food": "Épicerie et boissons",
+      "gear": "Équipement",
+      "home": "Maison, beauté, animaux",
+      "culture": "Jeux, musique, culture"
+    },
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair",
+    "more": "Voir le thème ↗",
+    "installHint": "Captures bureau, grand écran et mobile, en clair et en sombre :",
+    "all": "tous les thèmes ↗",
+    "items": {
+      "cellar": {
+        "kind": "Caviste",
+        "p": "Bordeaux de nuit, papier crème et titres Didone, comme une étiquette de château."
+      },
+      "arena": {
+        "kind": "Jeux vidéo",
+        "p": "Un launcher de jeu : vert acide, typo large et visuel cinéma."
+      },
+      "paws": {
+        "kind": "Animalerie",
+        "p": "Avoine, bleu collier et mandarine, avec un corgi et un chat en vitrine."
+      },
+      "roastery": {
+        "kind": "Torréfacteur",
+        "p": "Brun espresso, kraft et filets cuivre autour du torréfacteur."
+      },
+      "tech": {
+        "kind": "High-tech",
+        "p": "Carbone, aluminium et orange signal, centré sur les fiches techniques."
+      },
+      "bloom": {
+        "kind": "Beauté",
+        "p": "Lait et pivoine, une coiffeuse en arche et six étagères pastel."
+      },
+      "groove": {
+        "kind": "Disquaire",
+        "p": "Encre, papier chaud et pochettes saturées dont sortent les vinyles."
+      },
+      "summit": {
+        "kind": "Outdoor",
+        "p": "Photo de montagne pleine page, vert forêt et capitales condensées."
+      },
+      "teahouse": {
+        "kind": "Thés",
+        "p": "Jade de nuit, papier de riz et sceau vermillon, ouvert sur les jardins de thé."
+      },
+      "lagoon": {
+        "kind": "Tout catalogue",
+        "p": "Aéré et centré produit, en sarcelle et aqua."
+      },
+      "hearth": {
+        "kind": "Maison et déco",
+        "p": "Terre cuite, lin et sauge, niches en arche et salon en photo."
+      },
+      "drive": {
+        "kind": "Épicerie",
+        "p": "Click-and-collect plein écran : basilic, étiquettes prix citron, créneau de retrait."
+      },
+      "torque": {
+        "kind": "Pièces auto",
+        "p": "Bleu nuit et orange, avec un chercheur de pièces par référence ou dimension."
+      },
+      "culture": {
+        "kind": "Culture et loisirs",
+        "p": "Étagères blanches, jaune soleil et coups de cœur des libraires."
+      },
+      "aurora": {
+        "kind": "Tout catalogue",
+        "p": "La sœur violette de Lagoon, en dégradé bleu-violet."
+      },
+      "depot": {
+        "kind": "B2B",
+        "p": "Un catalogue professionnel : références, stocks et prix dégressifs."
+      },
+      "canvas": {
+        "kind": "Tout catalogue",
+        "p": "Éditorial et sobre, en neutres chauds et angles droits."
+      },
+      "retro_gaming": {
+        "kind": "Rétrogaming",
+        "p": "Une salle d'arcade de nuit : néons, police pixel, HUD et écran cathodique."
+      },
+      "blush": {
+        "kind": "Mode et accessoires",
+        "p": "Fond blanc, accents framboise et pied de page prune."
+      },
+      "volt": {
+        "kind": "Sport",
+        "p": "Sport-tech plein d'énergie, en violet électrique."
+      },
+      "prompt": {
+        "kind": "Outils pour devs",
+        "p": "Un terminal en vitrine, accents verts."
+      }
+    }
   },
   "plugins": {
     "title": "Plugins Sylius",

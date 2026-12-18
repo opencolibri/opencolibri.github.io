@@ -22,6 +22,7 @@
   "nav": {
     "why": "Why",
     "projects": "Projects",
+    "themes": "Themes",
     "plugins": "Plugins",
     "principles": "Principles",
     "contribute": "Contribute",
@@ -87,6 +88,125 @@
       { "name": "starter-dev-kit", "p": "Describes the shop in starter.yaml and applies only what differs, from an admin or the terminal." },
       { "name": "starter-upsun", "p": "Sets up, checks and deploys a Sylius application on Upsun." }
     ]
+  },
+  "themes": {
+    "tag": "Colibri Starter · Themes",
+    "titleHtml": "<span class=\"count\">{count} storefronts</span> ready to sell.",
+    "intro": "Wine, coffee, pets, electronics, video games… Each theme has its own typography, homepage and tone of voice. Pick the one that fits your trade: it installs with one command and stays yours.",
+    "proofs": [
+      {
+        "title": "Light and dark",
+        "p": "Visitors choose, and every theme takes care of both."
+      },
+      {
+        "title": "Readable by everyone",
+        "p": "WCAG 2.1 AA contrast, checked on every theme."
+      },
+      {
+        "title": "One command",
+        "p": "Switch themes without touching your catalogue."
+      }
+    ],
+    "filtersLabel": "Kind of shop",
+    "categories": {
+      "all": "All",
+      "general": "All-purpose",
+      "food": "Food and drink",
+      "gear": "Gear and supplies",
+      "home": "Home, beauty, pets",
+      "culture": "Games, music, culture"
+    },
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "more": "See the theme ↗",
+    "installHint": "Desktop, wide screen and mobile screenshots, light and dark:",
+    "all": "all the themes ↗",
+    "items": {
+      "cellar": {
+        "kind": "Wine merchant",
+        "p": "Night bordeaux, cream paper and Didone headings, like a château label."
+      },
+      "arena": {
+        "kind": "Video games",
+        "p": "A game launcher: acid lime, wide display type and a cinematic hero."
+      },
+      "paws": {
+        "kind": "Pet supplies",
+        "p": "Oat, collar navy and tangerine, with a corgi and a cat in the window."
+      },
+      "roastery": {
+        "kind": "Coffee roaster",
+        "p": "Espresso brown, kraft paper and copper fillets around the roaster."
+      },
+      "tech": {
+        "kind": "Electronics",
+        "p": "Carbon, aluminium and signal orange, built around the specs."
+      },
+      "bloom": {
+        "kind": "Beauty",
+        "p": "Milk and peony, an arched vanity and six pastel shelves."
+      },
+      "groove": {
+        "kind": "Record store",
+        "p": "Ink, warm paper and bold sleeves with records sliding out."
+      },
+      "summit": {
+        "kind": "Outdoor",
+        "p": "Full-bleed mountain photography, forest green and condensed capitals."
+      },
+      "teahouse": {
+        "kind": "Tea merchant",
+        "p": "Jade night, rice paper and a vermilion seal, opening onto the tea gardens."
+      },
+      "lagoon": {
+        "kind": "Any catalogue",
+        "p": "Airy and product-led, in teal and aqua."
+      },
+      "hearth": {
+        "kind": "Home and decor",
+        "p": "Terracotta, linen and sage, arched niches and a living room photo."
+      },
+      "drive": {
+        "kind": "Grocery",
+        "p": "Full-screen click and collect: basil green, lemon price tags, a pick-up slot."
+      },
+      "torque": {
+        "kind": "Car parts",
+        "p": "Midnight navy and orange, with a parts finder by reference or size."
+      },
+      "culture": {
+        "kind": "Culture and leisure",
+        "p": "White shelves, sunny yellow and the booksellers' picks."
+      },
+      "aurora": {
+        "kind": "Any catalogue",
+        "p": "Lagoon's violet sibling, in a blue-to-violet gradient."
+      },
+      "depot": {
+        "kind": "B2B",
+        "p": "A trade catalogue: references, stock and price breaks."
+      },
+      "canvas": {
+        "kind": "Any catalogue",
+        "p": "Clean and editorial, in warm neutrals and square corners."
+      },
+      "retro_gaming": {
+        "kind": "Retro gaming",
+        "p": "A night arcade: neon, pixel font, HUD and a CRT hero."
+      },
+      "blush": {
+        "kind": "Fashion and accessories",
+        "p": "White canvas, raspberry accents and a plum footer."
+      },
+      "volt": {
+        "kind": "Sport",
+        "p": "High-energy sport-tech in electric violet."
+      },
+      "prompt": {
+        "kind": "Developer tools",
+        "p": "A terminal in the shop window, with green accents."
+      }
+    }
   },
   "plugins": {
     "title": "Sylius plugins",

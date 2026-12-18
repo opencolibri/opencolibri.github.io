@@ -22,6 +22,7 @@
   "nav": {
     "why": "Por qué",
     "projects": "Proyectos",
+    "themes": "Temas",
     "plugins": "Plugins",
     "principles": "Principios",
     "contribute": "Contribuir",
@@ -87,6 +88,125 @@
       { "name": "starter-dev-kit", "p": "Describe la tienda en starter.yaml y aplica solo lo que cambia, desde un panel o el terminal." },
       { "name": "starter-upsun", "p": "Configura, comprueba y despliega una aplicación Sylius en Upsun." }
     ]
+  },
+  "themes": {
+    "tag": "Colibri Starter · Temas",
+    "titleHtml": "<span class=\"count\">{count} tiendas</span> listas para vender.",
+    "intro": "Vino, café, mascotas, electrónica, videojuegos… Cada tema tiene su tipografía, su página de inicio y su tono. Elige el de tu oficio: se instala con un comando y sigue siendo tuyo.",
+    "proofs": [
+      {
+        "title": "Claro y oscuro",
+        "p": "El visitante elige, y cada tema cuida los dos."
+      },
+      {
+        "title": "Legible para todos",
+        "p": "Contraste WCAG 2.1 AA, verificado en cada tema."
+      },
+      {
+        "title": "Un comando",
+        "p": "Cambia de tema sin tocar el catálogo."
+      }
+    ],
+    "filtersLabel": "Tipo de tienda",
+    "categories": {
+      "all": "Todos",
+      "general": "Polivalentes",
+      "food": "Alimentación y bebidas",
+      "gear": "Equipamiento",
+      "home": "Hogar, belleza, mascotas",
+      "culture": "Juegos, música, cultura"
+    },
+    "darkMode": "Modo oscuro",
+    "lightMode": "Modo claro",
+    "more": "Ver el tema ↗",
+    "installHint": "Capturas en escritorio, pantalla ancha y móvil, en claro y en oscuro:",
+    "all": "todos los temas ↗",
+    "items": {
+      "cellar": {
+        "kind": "Vinoteca",
+        "p": "Burdeos nocturno, papel crema y títulos Didone, como una etiqueta de château."
+      },
+      "arena": {
+        "kind": "Videojuegos",
+        "p": "Un launcher de juegos: verde ácido, tipografía ancha y portada de cine."
+      },
+      "paws": {
+        "kind": "Tienda de mascotas",
+        "p": "Avena, azul collar y mandarina, con un corgi y un gato en el escaparate."
+      },
+      "roastery": {
+        "kind": "Tostador de café",
+        "p": "Marrón espresso, papel kraft y filetes de cobre alrededor del tostador."
+      },
+      "tech": {
+        "kind": "Electrónica",
+        "p": "Carbono, aluminio y naranja señal, centrado en las fichas técnicas."
+      },
+      "bloom": {
+        "kind": "Belleza",
+        "p": "Leche y peonía, un tocador en arco y seis estantes pastel."
+      },
+      "groove": {
+        "kind": "Tienda de discos",
+        "p": "Tinta, papel cálido y fundas intensas de las que salen los vinilos."
+      },
+      "summit": {
+        "kind": "Outdoor",
+        "p": "Fotos de montaña a toda pantalla, verde bosque y mayúsculas estrechas."
+      },
+      "teahouse": {
+        "kind": "Tés",
+        "p": "Noche de jade, papel de arroz y un sello bermellón, abierto a los jardines de té."
+      },
+      "lagoon": {
+        "kind": "Cualquier catálogo",
+        "p": "Aireado y centrado en el producto, en verde azulado y aguamarina."
+      },
+      "hearth": {
+        "kind": "Hogar y decoración",
+        "p": "Terracota, lino y salvia, nichos en arco y una foto de salón."
+      },
+      "drive": {
+        "kind": "Supermercado",
+        "p": "Click and collect a toda pantalla: albahaca, etiquetas limón y franja de recogida."
+      },
+      "torque": {
+        "kind": "Recambios de coche",
+        "p": "Azul noche y naranja, con un buscador de piezas por referencia o medida."
+      },
+      "culture": {
+        "kind": "Cultura y ocio",
+        "p": "Estantes blancos, amarillo sol y las recomendaciones de los libreros."
+      },
+      "aurora": {
+        "kind": "Cualquier catálogo",
+        "p": "La hermana violeta de Lagoon, con un degradado azul-violeta."
+      },
+      "depot": {
+        "kind": "B2B",
+        "p": "Un catálogo profesional: referencias, stock y precios por volumen."
+      },
+      "canvas": {
+        "kind": "Cualquier catálogo",
+        "p": "Limpio y editorial, en neutros cálidos y esquinas rectas."
+      },
+      "retro_gaming": {
+        "kind": "Retro gaming",
+        "p": "Un salón recreativo nocturno: neón, fuente pixel, HUD y pantalla CRT."
+      },
+      "blush": {
+        "kind": "Moda y accesorios",
+        "p": "Fondo blanco, acentos frambuesa y pie de página ciruela."
+      },
+      "volt": {
+        "kind": "Deporte",
+        "p": "Sport-tech lleno de energía, en violeta eléctrico."
+      },
+      "prompt": {
+        "kind": "Herramientas para devs",
+        "p": "Un terminal en el escaparate, con acentos verdes."
+      }
+    }
   },
   "plugins": {
     "title": "Plugins de Sylius",
