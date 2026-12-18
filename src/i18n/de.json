@@ -22,6 +22,7 @@
   "nav": {
     "why": "Warum",
     "projects": "Projekte",
+    "themes": "Themes",
     "plugins": "Plugins",
     "principles": "Grundsätze",
     "contribute": "Mitmachen",
@@ -87,6 +88,125 @@
       { "name": "starter-dev-kit", "p": "Beschreibt den Shop in starter.yaml und wendet nur die Unterschiede an, im Admin oder im Terminal." },
       { "name": "starter-upsun", "p": "Richtet eine Sylius-Anwendung auf Upsun ein, prüft und deployt sie." }
     ]
+  },
+  "themes": {
+    "tag": "Colibri Starter · Themes",
+    "titleHtml": "<span class=\"count\">{count} Shops</span>, bereit zum Verkaufen.",
+    "intro": "Wein, Kaffee, Tierbedarf, Elektronik, Videospiele… Jedes Theme hat seine eigene Typografie, Startseite und Tonalität. Wählen Sie das passende für Ihre Branche: Es wird mit einem Befehl installiert und gehört Ihnen.",
+    "proofs": [
+      {
+        "title": "Hell und dunkel",
+        "p": "Die Besucher wählen, jedes Theme gestaltet beide Modi."
+      },
+      {
+        "title": "Für alle lesbar",
+        "p": "Kontraste nach WCAG 2.1 AA, bei jedem Theme geprüft."
+      },
+      {
+        "title": "Ein Befehl",
+        "p": "Theme wechseln, ohne den Katalog anzufassen."
+      }
+    ],
+    "filtersLabel": "Art des Shops",
+    "categories": {
+      "all": "Alle",
+      "general": "Vielseitig",
+      "food": "Lebensmittel und Getränke",
+      "gear": "Ausrüstung",
+      "home": "Wohnen, Beauty, Tiere",
+      "culture": "Spiele, Musik, Kultur"
+    },
+    "darkMode": "Dunkler Modus",
+    "lightMode": "Heller Modus",
+    "more": "Theme ansehen ↗",
+    "installHint": "Screenshots für Desktop, Breitbild und Mobil, hell und dunkel:",
+    "all": "alle Themes ↗",
+    "items": {
+      "cellar": {
+        "kind": "Weinhandel",
+        "p": "Nachtbordeaux, cremefarbenes Papier und Didone-Titel wie ein Château-Etikett."
+      },
+      "arena": {
+        "kind": "Videospiele",
+        "p": "Ein Game-Launcher: Säuregrün, breite Schrift und ein Kino-Hero."
+      },
+      "paws": {
+        "kind": "Tierbedarf",
+        "p": "Hafer, Halsbandblau und Mandarine, mit Corgi und Katze im Schaufenster."
+      },
+      "roastery": {
+        "kind": "Kaffeerösterei",
+        "p": "Espressobraun, Kraftpapier und Kupferlinien rund um den Röster."
+      },
+      "tech": {
+        "kind": "Elektronik",
+        "p": "Carbon, Aluminium und Signalorange, rund um die technischen Daten."
+      },
+      "bloom": {
+        "kind": "Beauty",
+        "p": "Milch und Pfingstrose, ein Schminktisch im Bogen und sechs Pastellregale."
+      },
+      "groove": {
+        "kind": "Plattenladen",
+        "p": "Tinte, warmes Papier und kräftige Cover, aus denen Platten gleiten."
+      },
+      "summit": {
+        "kind": "Outdoor",
+        "p": "Bergfotos im Vollbild, Waldgrün und schmale Versalien."
+      },
+      "teahouse": {
+        "kind": "Teehandel",
+        "p": "Jadenacht, Reispapier und ein zinnoberrotes Siegel mit Blick auf die Teegärten."
+      },
+      "lagoon": {
+        "kind": "Jeder Katalog",
+        "p": "Luftig und produktorientiert, in Petrol und Aqua."
+      },
+      "hearth": {
+        "kind": "Wohnen und Deko",
+        "p": "Terrakotta, Leinen und Salbei, Bogennischen und ein Wohnzimmerfoto."
+      },
+      "drive": {
+        "kind": "Lebensmittel",
+        "p": "Click & Collect im Vollbild: Basilikum, Preisschilder in Zitronengelb, Abholfenster."
+      },
+      "torque": {
+        "kind": "Autoteile",
+        "p": "Nachtblau und Orange, mit Teilesuche nach Nummer oder Größe."
+      },
+      "culture": {
+        "kind": "Kultur und Freizeit",
+        "p": "Weiße Regale, Sonnengelb und die Tipps der Buchhändler."
+      },
+      "aurora": {
+        "kind": "Jeder Katalog",
+        "p": "Die violette Schwester von Lagoon, mit Blau-Violett-Verlauf."
+      },
+      "depot": {
+        "kind": "B2B",
+        "p": "Ein Fachhandelskatalog: Artikelnummern, Bestand und Staffelpreise."
+      },
+      "canvas": {
+        "kind": "Jeder Katalog",
+        "p": "Klar und redaktionell, in warmen Neutraltönen und eckig."
+      },
+      "retro_gaming": {
+        "kind": "Retro-Gaming",
+        "p": "Eine nächtliche Spielhalle: Neon, Pixelschrift, HUD und Röhrenbildschirm."
+      },
+      "blush": {
+        "kind": "Mode und Accessoires",
+        "p": "Weißer Grund, Himbeerakzente und ein pflaumenfarbener Footer."
+      },
+      "volt": {
+        "kind": "Sport",
+        "p": "Energiegeladenes Sport-Tech in elektrischem Violett."
+      },
+      "prompt": {
+        "kind": "Entwickler-Tools",
+        "p": "Ein Terminal im Schaufenster, mit grünen Akzenten."
+      }
+    }
   },
   "plugins": {
     "title": "Sylius-Plugins",

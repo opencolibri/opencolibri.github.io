@@ -2,7 +2,8 @@ name: Deploy to GitHub Pages
 
 # Deploys the organization website at https://opencolibri.org/.
 # Pull requests only build it. The daily run picks up changes to the manifesto, fetched at build time from
-# opencolibri/.github (see src/content.config.ts).
+# opencolibri/.github (see src/content.config.ts), and to the storefront theme thumbnails, fetched from
+# opencolibri/starter (see src/components/Themes.astro).
 
 on:
   push:

@@ -22,6 +22,7 @@
   "nav": {
     "why": "De ce",
     "projects": "Proiecte",
+    "themes": "Teme",
     "plugins": "Pluginuri",
     "principles": "Principii",
     "contribute": "Contribuie",
@@ -87,6 +88,125 @@
       { "name": "starter-dev-kit", "p": "Descrie magazinul în starter.yaml și aplică doar diferențele, din panoul de administrare sau din terminal." },
       { "name": "starter-upsun", "p": "Configurează, verifică și publică o aplicație Sylius pe Upsun." }
     ]
+  },
+  "themes": {
+    "tag": "Colibri Starter · Teme",
+    "titleHtml": "<span class=\"count\">{count} magazine</span> gata de vânzare.",
+    "intro": "Vin, cafea, animale, electronice, jocuri video… Fiecare temă are tipografia, pagina de start și tonul ei. Alege-o pe cea potrivită meseriei tale: se instalează cu o comandă și rămâne a ta.",
+    "proofs": [
+      {
+        "title": "Luminos și întunecat",
+        "p": "Vizitatorul alege, iar fiecare temă le îngrijește pe amândouă."
+      },
+      {
+        "title": "Lizibil pentru toți",
+        "p": "Contrast WCAG 2.1 AA, verificat pe fiecare temă."
+      },
+      {
+        "title": "O singură comandă",
+        "p": "Schimbă tema fără să atingi catalogul."
+      }
+    ],
+    "filtersLabel": "Tipul magazinului",
+    "categories": {
+      "all": "Toate",
+      "general": "Universale",
+      "food": "Alimente și băuturi",
+      "gear": "Echipamente",
+      "home": "Casă, frumusețe, animale",
+      "culture": "Jocuri, muzică, cultură"
+    },
+    "darkMode": "Mod întunecat",
+    "lightMode": "Mod luminos",
+    "more": "Vezi tema ↗",
+    "installHint": "Capturi pe desktop, ecran lat și mobil, luminos și întunecat:",
+    "all": "toate temele ↗",
+    "items": {
+      "cellar": {
+        "kind": "Vinotecă",
+        "p": "Bordo de noapte, hârtie crem și titluri Didone, ca o etichetă de château."
+      },
+      "arena": {
+        "kind": "Jocuri video",
+        "p": "Un launcher de jocuri: verde acid, litere late și o imagine cinematografică."
+      },
+      "paws": {
+        "kind": "Produse pentru animale",
+        "p": "Ovăz, bleumarin și mandarină, cu un corgi și o pisică în vitrină."
+      },
+      "roastery": {
+        "kind": "Prăjitorie de cafea",
+        "p": "Maro espresso, hârtie kraft și linii de cupru în jurul prăjitorului."
+      },
+      "tech": {
+        "kind": "Electronice",
+        "p": "Carbon, aluminiu și portocaliu de semnalizare, centrat pe specificații."
+      },
+      "bloom": {
+        "kind": "Frumusețe",
+        "p": "Lapte și bujor, o măsuță de toaletă în arc și șase rafturi pastel."
+      },
+      "groove": {
+        "kind": "Magazin de viniluri",
+        "p": "Cerneală, hârtie caldă și coperți intense din care alunecă discurile."
+      },
+      "summit": {
+        "kind": "Outdoor",
+        "p": "Fotografii de munte pe tot ecranul, verde de pădure și majuscule înguste."
+      },
+      "teahouse": {
+        "kind": "Ceaiuri",
+        "p": "Noapte de jad, hârtie de orez și un sigiliu vermilion, cu vedere spre grădinile de ceai."
+      },
+      "lagoon": {
+        "kind": "Orice catalog",
+        "p": "Aerisit și centrat pe produs, în turcoaz și aqua."
+      },
+      "hearth": {
+        "kind": "Casă și decor",
+        "p": "Teracotă, in și salvie, nișe în arc și o fotografie de sufragerie."
+      },
+      "drive": {
+        "kind": "Băcănie",
+        "p": "Click and collect pe tot ecranul: busuioc, etichete de preț lămâie, interval de ridicare."
+      },
+      "torque": {
+        "kind": "Piese auto",
+        "p": "Bleumarin de noapte și portocaliu, cu căutare de piese după cod sau dimensiune."
+      },
+      "culture": {
+        "kind": "Cultură și timp liber",
+        "p": "Rafturi albe, galben însorit și recomandările librarilor."
+      },
+      "aurora": {
+        "kind": "Orice catalog",
+        "p": "Sora violetă a lui Lagoon, într-un degradeu albastru-violet."
+      },
+      "depot": {
+        "kind": "B2B",
+        "p": "Un catalog profesional: coduri, stoc și prețuri pe cantitate."
+      },
+      "canvas": {
+        "kind": "Orice catalog",
+        "p": "Curat și editorial, în neutre calde și colțuri drepte."
+      },
+      "retro_gaming": {
+        "kind": "Retro gaming",
+        "p": "O sală de jocuri noaptea: neon, font pixel, HUD și ecran CRT."
+      },
+      "blush": {
+        "kind": "Modă și accesorii",
+        "p": "Fundal alb, accente de zmeură și subsol prună."
+      },
+      "volt": {
+        "kind": "Sport",
+        "p": "Sport-tech plin de energie, în violet electric."
+      },
+      "prompt": {
+        "kind": "Unelte pentru dezvoltatori",
+        "p": "Un terminal în vitrină, cu accente verzi."
+      }
+    }
   },
   "plugins": {
     "title": "Pluginuri Sylius",
