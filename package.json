@@ -7,13 +7,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "a11y": "node scripts/check-accessibility.mjs"
   },
   "dependencies": {
     "astro": "^7.2.7"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "axe-core": "^4.13.0",
+    "puppeteer-core": "^26.3.0",
     "typescript": "^6.0.3"
   }
 }

@@ -1,7 +1,7 @@
 name: Deploy to GitHub Pages
 
 # Deploys the organization website at https://opencolibri.org/.
-# Pull requests only build it. The daily run picks up changes to the manifesto, fetched at build time from
+# Pull requests only build it and check its accessibility. The daily run picks up changes to the manifesto, fetched at build time from
 # opencolibri/.github (see src/content.config.ts), and to the storefront theme thumbnails, fetched from
 # opencolibri/starter (see src/components/Themes.astro).
 
@@ -38,6 +38,9 @@ jobs:
           npm ci
           npm run check
           npm run build
+      - name: Check the accessibility (WCAG 2.1 AA)
+        if: github.event_name == 'pull_request'
+        run: npm run a11y
       - name: Upload the site
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
