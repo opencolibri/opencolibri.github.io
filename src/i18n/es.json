@@ -93,7 +93,7 @@
     },
     "darkMode": "Modo oscuro",
     "lightMode": "Modo claro",
-    "more": "Ver la tienda ↗",
+    "more": "Ver capturas del tema ↗",
     "all": "Todas las capturas ↗",
     "devHint": "Desarrolladores, un comando:",
     "items": {
@@ -256,7 +256,9 @@
         ]
       }
     ],
-    "note": "Tu desarrollador añade o quita cada funcionalidad con un comando, y tus datos se conservan.",
+    "note": "Tu desarrollador añade o quita cada funcionalidad con un comando. Tus datos son tuyos, pero al quitar una funcionalidad se pueden borrar los que ha guardado, como los reembolsos y sus notas de crédito: haz antes una copia de seguridad.",
+    "checkoutLicense": "El pago en una página es un plugin de Sylius con licencia BUSL 1.1, que no es de código abierto: para usarlo en producción hay que mantener activa la telemetría de Sylius, y no puede servir para crear una oferta competidora.",
+    "checkoutLicenseLink": "Leer la licencia ↗",
     "ownTitle": "Mantenidos por OpenColibri",
     "ownIntro": "Plugins que mantiene la propia organización, para cualquier tienda Sylius 2.",
     "docs": "Documentación ↗",
@@ -266,7 +268,7 @@
         "status": "Etiquetas próximamente",
         "title": "Entrega en puntos Mondial Relay",
         "name": "Plugin Mondial Relay",
-        "p": "Tus clientes eligen el punto de recogida más cercano al pagar, en un mapa o una lista, y tú lo ves en el pedido."
+        "p": "Tus clientes eligen el punto de recogida más cercano al pagar en una lista, y tú lo ves en el pedido."
       },
       "freeGift": {
         "tag": "Promociones",

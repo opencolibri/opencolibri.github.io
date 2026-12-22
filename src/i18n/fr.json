@@ -93,7 +93,7 @@
     },
     "darkMode": "Mode sombre",
     "lightMode": "Mode clair",
-    "more": "Voir la boutique ↗",
+    "more": "Voir les captures du thème ↗",
     "all": "Toutes les captures ↗",
     "devHint": "Développeurs, en une commande :",
     "items": {
@@ -256,7 +256,9 @@
         ]
       }
     ],
-    "note": "Votre développeur ajoute ou retire chaque fonctionnalité en une commande, et vos données suivent.",
+    "note": "Votre développeur ajoute ou retire chaque fonctionnalité en une commande. Vos données vous appartiennent, mais retirer une fonctionnalité peut supprimer celles qu'elle a enregistrées, comme les remboursements et leurs avoirs : sauvegardez-les avant.",
+    "checkoutLicense": "La commande en une page est un plugin de Sylius sous licence BUSL 1.1, qui n'est pas open source : l'utiliser en production impose de laisser la télémétrie de Sylius active, et il ne peut pas servir à bâtir une offre concurrente.",
+    "checkoutLicenseLink": "Lire la licence ↗",
     "ownTitle": "Maintenus par OpenColibri",
     "ownIntro": "Les plugins que l'organisation maintient elle-même, pour toute boutique Sylius 2.",
     "docs": "Documentation ↗",
@@ -266,7 +268,7 @@
         "status": "Étiquettes à venir",
         "title": "Livraison en point relais Mondial Relay",
         "name": "Plugin Mondial Relay",
-        "p": "Vos clients choisissent le point relais le plus proche à la commande, sur une carte ou une liste, et vous le retrouvez sur la commande."
+        "p": "Vos clients choisissent le point relais le plus proche à la commande dans une liste, et vous le retrouvez sur la commande."
       },
       "freeGift": {
         "tag": "Promotions",

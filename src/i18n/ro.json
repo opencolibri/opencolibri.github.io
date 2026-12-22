@@ -93,7 +93,7 @@
     },
     "darkMode": "Mod întunecat",
     "lightMode": "Mod luminos",
-    "more": "Vezi magazinul ↗",
+    "more": "Vezi capturile temei ↗",
     "all": "Toate capturile ↗",
     "devHint": "Dezvoltatori, o comandă:",
     "items": {
@@ -256,7 +256,9 @@
         ]
       }
     ],
-    "note": "Dezvoltatorul tău adaugă sau elimină fiecare funcționalitate cu o comandă, iar datele rămân.",
+    "note": "Dezvoltatorul tău adaugă sau elimină fiecare funcționalitate cu o comandă. Datele îți aparțin, dar eliminarea unei funcționalități poate șterge datele salvate de ea, cum ar fi rambursările și notele lor de credit: fă mai întâi o copie de rezervă.",
+    "checkoutLicense": "Comanda pe o pagină este un plugin Sylius sub licența BUSL 1.1, care nu este open source: folosirea lui în producție cere ca telemetria Sylius să rămână activă, iar pluginul nu poate servi la crearea unei oferte concurente.",
+    "checkoutLicenseLink": "Citește licența ↗",
     "ownTitle": "Întreținute de OpenColibri",
     "ownIntro": "Pluginuri pe care organizația le întreține ea însăși, pentru orice magazin Sylius 2.",
     "docs": "Documentație ↗",
@@ -266,7 +268,7 @@
         "status": "Etichete în curând",
         "title": "Livrare la punctele Mondial Relay",
         "name": "Pluginul Mondial Relay",
-        "p": "Clienții aleg cel mai apropiat punct de ridicare la comandă, pe hartă sau într-o listă, iar tu îl vezi pe comandă."
+        "p": "Clienții aleg cel mai apropiat punct de ridicare la comandă dintr-o listă, iar tu îl vezi pe comandă."
       },
       "freeGift": {
         "tag": "Promoții",
