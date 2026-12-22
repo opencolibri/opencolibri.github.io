@@ -530,9 +530,19 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 
 /* ---- Who is behind ---- */
 .team-sec .section-head { margin-bottom: clamp(2rem, 4vw, 2.8rem); }
-.team-yours { border: 2px dashed var(--line); background: transparent; display: flex; flex-direction: column; align-items: flex-start; }
-.team-yours p { margin-bottom: 1.2rem; }
-.team-yours .btn { margin-top: auto; }
+.team-grid .team-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.team-card .scene { aspect-ratio: 520 / 220; }
+.team-body { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: clamp(1.4rem, 3vw, 2.1rem); }
+.team-body p { margin-bottom: 0; }
+/* The place to take: across the row, with its scene on the side */
+.team-grid .team-yours { grid-column: 1 / -1; flex-direction: row-reverse; border: 2px dashed var(--line); background: transparent; }
+.team-yours .scene { flex: 0 0 50%; aspect-ratio: 560 / 270; }
+.team-yours .team-body { justify-content: center; }
+.team-yours .team-body p { margin-bottom: 1.2rem; }
+@media (max-width: 760px) {
+    .team-grid .team-yours { flex-direction: column; }
+    .team-yours .scene { flex: none; }
+}
 
 /* ---- Roadmap ---- */
 .road-sec .section-head { margin-bottom: clamp(2rem, 4vw, 2.8rem); }

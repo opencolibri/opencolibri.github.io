@@ -1,19 +1,19 @@
 ---
-// Small storefront scenes at the top of the feature and plugin cards. They are decorative (hidden from assistive technologies) and
+// Small storefront scenes at the top of the feature, plugin and team cards. They are decorative (hidden from assistive technologies) and
 // carry no words, only figures and codes, so the same drawing serves every language.
-export type SceneName = 'payment' | 'delivery' | 'orders' | 'catalog' | 'trust' | 'international' | 'mondialRelay' | 'freeGift';
+export type SceneName = 'payment' | 'delivery' | 'orders' | 'catalog' | 'trust' | 'international' | 'mondialRelay' | 'freeGift' | 'agencies' | 'contributors' | 'company';
 
 interface Props {
   name: SceneName;
 }
 
 const { name } = Astro.props;
-const viewBox = { payment: '0 0 520 220', delivery: '0 0 520 220', mondialRelay: '0 0 520 220', freeGift: '0 0 520 220', international: '0 0 560 270' }[name as string] ?? '0 0 345 190';
+const viewBox = { payment: '0 0 520 220', delivery: '0 0 520 220', mondialRelay: '0 0 520 220', freeGift: '0 0 520 220', agencies: '0 0 520 220', contributors: '0 0 520 220', international: '0 0 560 270', company: '0 0 560 270' }[name as string] ?? '0 0 345 190';
 const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
 ---
 
 <div class={`scene scene-${name}`} aria-hidden="true">
-  <svg viewBox={viewBox} preserveAspectRatio="xMidYMid slice" focusable="false">
+  <svg viewBox={viewBox} preserveAspectRatio={`xMidYMid ${name === 'company' ? 'meet' : 'slice'}`} focusable="false">
     {name === 'payment' && (
       <>
         <circle class="wash" cx="70" cy="210" r="120" />
@@ -235,6 +235,86 @@ const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
         ))}
       </>
     )}
+    {name === 'agencies' && (
+      <>
+        <circle class="wash" cx="260" cy="230" r="170" />
+        <path class="ground" d="M-10 190h540v40H-10Z" />
+        {[38, 366].map((x, i) => (
+          <g transform={`translate(${x} 0)`}>
+            <rect class="panel" y="52" width="116" height="140" rx="10" />
+            <path class={i ? 'ac' : 'faded'} d="M0 62a10 10 0 0 1 10-10h96a10 10 0 0 1 10 10v20H0Z" />
+            <path class="on-ac-line" d="m49 61-7 6 7 6M67 61l7 6-7 6M61 59l-6 16" />
+            {[94, 122].map((y) => [14, 46, 78].map((wx) => <rect class={i ? 'tint' : 'mute'} x={wx} y={y} width="24" height="18" rx="4" />))}
+            <path class={i ? 'ac' : 'faded'} d="M44 192v-34a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v34Z" />
+          </g>
+        ))}
+        <path class="route" d="M112 38C170 4 350 4 402 34" /><path class="ac-line arrow" d="m390 22 14 13-18 5" />
+        <g class="handover">
+          <rect class="panel" x="202" y="96" width="116" height="96" rx="8" />
+          <path class="sun" d="M206 72h108l12 28H194Z" />
+          <path class="warm" d="M233 72h27v28h-33ZM287 72h27l12 28h-33Z" />
+          <path class="scallop" d="M194 100h33a16.5 11 0 0 1-33 0ZM260 100h33a16.5 11 0 0 1-33 0Z" />
+          <path class="warm" d="M227 100h33a16.5 11 0 0 1-33 0ZM293 100h33a16.5 11 0 0 1-33 0Z" />
+          <rect class="tint" x="213" y="120" width="56" height="48" rx="6" />
+          <g transform="translate(241 144.5)"><path class="ac" d={shirt} /></g>
+          <path class="ac" d="M279 192v-66a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v66Z" /><circle class="sun" cx="300" cy="158" r="2.5" />
+        </g>
+      </>
+    )}
+
+    {name === 'contributors' && (
+      <>
+        <circle class="wash" cx="260" cy="110" r="190" />
+        <circle class="wash" cx="260" cy="110" r="140" />
+        <path class="link" d="M66 62 260 110 66 162M454 62 260 110 454 162" />
+        <rect class="panel" x="128" y="22" width="264" height="176" rx="16" />
+        <circle class="ac-line" cx="152" cy="40" r="4" /><circle class="ac-line" cx="152" cy="58" r="4" /><circle class="ac-line" cx="166" cy="45" r="4" /><path class="ac-line" d="M152 44v10m0-2c0-4 10 0 13-3" />
+        <rect class="ink" x="182" y="45" width="96" height="7" rx="3.5" />
+        <rect class="ac" x="326" y="37" width="50" height="24" rx="12" /><path class="on-ac-line pop" d="m344 49 5 5 9-10" />
+        {[
+          ['same', 24, 96], ['removed', 40, 84], ['added', 40, 124], ['added', 40, 72], ['same', 24, 58],
+        ].map(([kind, indent, width], i) => (
+          <g class={kind === 'added' ? 'added' : undefined}>
+            {kind !== 'same' && <rect class={`${kind}-row`} x="140" y={72 + i * 23} width="240" height="20" rx="5" />}
+            {kind !== 'same' && <text class={`${kind}-sign`} x="149" y={87 + i * 23} font-size="14">{kind === 'added' ? '+' : '−'}</text>}
+            <rect class={kind === 'same' ? 'mute' : `${kind}-sign`} x={142 + Number(indent)} y={79 + i * 23} width={width} height="6" rx="3" />
+          </g>
+        ))}
+        {[[66, 62, '#f28731'], [66, 162, '#067c86'], [454, 62, '#c43773'], [454, 162, '#0c75bb']].map(([x, y, color], i) => (
+          <g transform={`translate(${x} ${y})`}><g class="person" style={`--i:${i}`}>
+            <circle class="panel" r="33" /><circle r="29" fill={String(color)} />
+            <circle class="skin" cy="-7" r="9.5" /><path class="skin" d="M-18 20.5a18 16 0 0 1 36 0A27 27 0 0 1-18 20.5Z" />
+            <circle class="panel" cx="23" cy="22" r="11" /><path class="ok-line" d="m18 22 4 4 7-8" />
+          </g></g>
+        ))}
+      </>
+    )}
+
+    {name === 'company' && (
+      <>
+        <circle class="wash" cx="280" cy="180" r="170" />
+        {[[67, 42], [215, 42], [363, 42], [67, 144], [363, 144]].map(([x, y], i) => (
+          <g transform={`translate(${x} ${y})`}>
+            <rect class="panel" width="130" height="84" rx="14" />
+            <path class="logo" d={[
+              'M22 54V30h12a12 12 0 0 1 0 24Z',
+              'M22 42a13 13 0 1 0 26 0 13 13 0 1 0-26 0Zm8 0a5 5 0 1 1 10 0 5 5 0 1 1-10 0Z',
+              'M35 28 49 54H21Z',
+              'M35 27 50 42 35 57 20 42Z',
+              'M22 29h11v11H22ZM37 29h11v11H37ZM22 44h11v11H22ZM37 44h11v11H37Z',
+            ][i]} />
+            <rect class="mute" x="60" y="33" width={[50, 42, 46, 48, 40][i]} height="7" rx="3.5" /><rect class="mute" x="60" y="46" width="28" height="5" rx="2.5" />
+          </g>
+        ))}
+        <rect class="slot" x="215" y="144" width="130" height="84" rx="14" />
+        <g class="slot-plus"><circle class="ac" cx="280" cy="186" r="20" /><path class="on-ac-line" stroke-width="3.5" d="M280 177v18M271 186h18" /></g>
+        <g class="slot-sign">
+          <rect class="ac" x="213" y="142" width="134" height="88" rx="16" />
+          <path class="on-ac" d="M236 173h30l5 11h-40ZM236 187h30v14h-11v-9h-8v9h-11Z" />
+          <rect class="on-ac" x="282" y="177" width="44" height="7" rx="3.5" /><rect class="on-ac" x="282" y="190" width="28" height="5" rx="2.5" opacity=".6" />
+        </g>
+      </>
+    )}
   </svg>
 </div>
 
@@ -249,8 +329,11 @@ const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
   .scene-international { --bg: light-dark(#c5e4fa, #12314b); --ac: light-dark(#0c75bb, #5bb8f0); }
   .scene-mondialRelay { --bg: light-dark(#ffdcbf, #43291a); --ac: light-dark(#cf5312, #ff9a55); }
   .scene-freeGift { --bg: light-dark(#ffd3d6, #48202a); --ac: light-dark(#cf2347, #ff8299); }
+  .scene-agencies { --bg: light-dark(#bfece9, #0f3b3d); --ac: light-dark(#067c86, #3fc6cf); }
+  .scene-contributors { --bg: light-dark(#d8d5fa, #272350); --ac: light-dark(#494395, #aaa3f7); }
+  .scene-company { --bg: light-dark(#ffe98f, #3d3310); --ac: light-dark(#946200, #fbc712); }
 
-  svg { display: block; width: 100%; height: 100%; }
+  svg { display: block; width: 100%; height: 100%; overflow: visible; }
   text { font-family: var(--sans); font-weight: 700; letter-spacing: -.02em; }
 
   .panel, .panel-dot { fill: var(--surface); }
@@ -295,6 +378,22 @@ const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
   .tote-bag { fill: #fff6ee; }
   .tote-mark { fill: #cf2347; }
 
+  .ground { fill: light-dark(#8fd3cf, #1b5558); }
+  .faded { fill: light-dark(#6f9da0, #5d8588); }
+  .scallop { fill: #e0ad00; }
+
+  .link { fill: none; stroke: var(--ac); stroke-width: 2.4; stroke-dasharray: 2 7; stroke-linecap: round; opacity: .6; }
+  .added-row { fill: light-dark(#d9f2e0, #17402a); }
+  .removed-row { fill: light-dark(#fde0de, #4a2222); }
+  .added-sign { fill: light-dark(#1d7a3e, #6fd693); }
+  .removed-sign { fill: light-dark(#c4321f, #ff8a75); }
+  .skin { fill: #ffffff; }
+  .ok-line { fill: none; stroke: light-dark(#1d7a3e, #6fd693); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+  .logo { fill: light-dark(#9fb0b3, #5b777b); fill-rule: evenodd; }
+  .slot { fill: color-mix(in srgb, var(--surface) 45%, transparent); stroke: var(--ac); stroke-width: 2.5; stroke-dasharray: 7 6; }
+  .slot-sign { opacity: 0; }
+
   .globe { stroke: var(--on); stroke-width: 1.6; opacity: .45; }
   .flight { stroke: var(--ac); stroke-dasharray: 2 8; stroke-width: 3; }
 
@@ -303,31 +402,40 @@ const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
 
   /* The scene plays when the pointer enters the card. */
   @media (prefers-reduced-motion: no-preference) {
-    .slide-back, .slide-front, .invoice, .bubble, .tier, .float, .press, .tote, .lid { transition: transform .6s var(--ease); }
+    .slide-back, .slide-front, .invoice, .bubble, .tier, .float, .press, .tote, .lid, .handover { transition: transform .6s var(--ease); }
     .bounce, .press, .pulse, .pop, .digit { transform-box: fill-box; transform-origin: center; }
     .bounce { transform-origin: bottom; }
+    .handover { transform: translateX(-24px); }
+    .person, .slot-plus, .slot-sign { transform-box: fill-box; transform-origin: center; }
+    .slot-plus, .slot-sign { transition: transform .5s var(--ease), opacity .25s; }
     .confetti { transform-box: fill-box; transform-origin: center; }
     .lid { transform-box: fill-box; transform-origin: left bottom; }
     .fill { transform-box: fill-box; transform-origin: left; }
     .typed { transform-box: fill-box; transform-origin: left; }
 
-    :global(:is(.feat-card, .plug):hover) .slide-back { transform: translate(14px, -8px); }
-    :global(:is(.feat-card, .plug):hover) .slide-front { transform: translate(-6px, 6px); }
-    :global(:is(.feat-card, .plug):hover) .press { transform: scale(1.04); }
-    :global(:is(.feat-card, .plug):hover) .pop { animation: scene-pop .5s var(--ease); }
-    :global(:is(.feat-card, .plug):hover) .bounce { animation: scene-bounce .8s var(--ease); }
-    :global(:is(.feat-card, .plug):hover) .route { animation: scene-route 1s linear infinite; }
-    :global(:is(.feat-card, .plug):hover) .invoice { transform: translate(16px, -6px); }
-    :global(:is(.feat-card, .plug):hover) .typed { animation: scene-type .8s steps(9); }
-    :global(:is(.feat-card, .plug):hover) .tier-2 { transform: translateX(8px); }
-    :global(:is(.feat-card, .plug):hover) .pulse { animation: scene-pulse .7s var(--ease); }
-    :global(:is(.feat-card, .plug):hover) .digit { animation: scene-pop .45s var(--ease) calc(var(--i) * 70ms) backwards; }
-    :global(:is(.feat-card, .plug):hover) .float { transform: translateY(-7px); transition-delay: calc(var(--i) * 80ms); }
-    :global(:is(.feat-card, .plug):hover) .tote { transform: translateY(-62px); }
-    :global(:is(.feat-card, .plug):hover) .lid { transform: rotate(-20deg); }
-    :global(:is(.feat-card, .plug):hover) .fill { animation: scene-type .8s var(--ease); }
-    :global(:is(.feat-card, .plug):hover) .gift-row { animation: scene-drop .6s var(--ease) .35s backwards; }
-    :global(:is(.feat-card, .plug):hover) .confetti { animation: scene-pop .5s var(--ease) calc(.2s + var(--i) * 60ms) backwards; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .slide-back { transform: translate(14px, -8px); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .slide-front { transform: translate(-6px, 6px); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .press { transform: scale(1.04); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .pop { animation: scene-pop .5s var(--ease); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .bounce { animation: scene-bounce .8s var(--ease); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .route { animation: scene-route 1s linear infinite; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .invoice { transform: translate(16px, -6px); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .typed { animation: scene-type .8s steps(9); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .tier-2 { transform: translateX(8px); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .pulse { animation: scene-pulse .7s var(--ease); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .digit { animation: scene-pop .45s var(--ease) calc(var(--i) * 70ms) backwards; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .float { transform: translateY(-7px); transition-delay: calc(var(--i) * 80ms); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .tote { transform: translateY(-62px); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .lid { transform: rotate(-20deg); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .fill { animation: scene-type .8s var(--ease); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .gift-row { animation: scene-drop .6s var(--ease) .35s backwards; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .confetti { animation: scene-pop .5s var(--ease) calc(.2s + var(--i) * 60ms) backwards; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .handover { transform: translateX(24px); transition-duration: 1s; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .added { animation: scene-drop .5s var(--ease) .25s backwards; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .person { animation: scene-pop .5s var(--ease) calc(var(--i) * 90ms) backwards; }
+    :global(:is(.feat-card, .plug, .team-card):hover) .slot-plus { transform: scale(.5); opacity: 0; }
+    .slot-sign { transform: scale(.85); }
+    :global(:is(.feat-card, .plug, .team-card):hover) .slot-sign { transform: none; opacity: 1; }
   }
   @keyframes scene-pop { from { transform: scale(.3); opacity: 0; } }
   @keyframes scene-bounce { 0%, 60%, 100% { transform: none; } 25% { transform: translateY(-16px); } 45% { transform: scale(1.08, .9); } 75% { transform: translateY(-5px); } }
