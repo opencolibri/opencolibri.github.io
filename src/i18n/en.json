@@ -93,7 +93,7 @@
     },
     "darkMode": "Dark mode",
     "lightMode": "Light mode",
-    "more": "See the shop ↗",
+    "more": "See theme screenshots ↗",
     "all": "All the screenshots ↗",
     "devHint": "Developers, one command:",
     "items": {
@@ -256,7 +256,9 @@
         ]
       }
     ],
-    "note": "Your developer adds or removes each feature with one command, and your data comes along.",
+    "note": "Your developer adds or removes each feature with one command. Your data belongs to you, but removing a feature can delete the data it stored, such as refunds and their credit memos: back it up first.",
+    "checkoutLicense": "The one page checkout is a Sylius plugin under the BUSL 1.1 license, which is not open source: using it in production requires keeping the Sylius telemetry enabled, and it cannot be used to build a competing offering.",
+    "checkoutLicenseLink": "Read the license ↗",
     "ownTitle": "Maintained by OpenColibri",
     "ownIntro": "Plugins the organization maintains itself, for any Sylius 2 shop.",
     "docs": "Documentation ↗",
@@ -266,7 +268,7 @@
         "status": "Labels coming soon",
         "title": "Delivery to Mondial Relay pickup points",
         "name": "Mondial Relay plugin",
-        "p": "Your customers choose the nearest pickup point at checkout, on a map or a list, and you see it on the order."
+        "p": "Your customers choose the nearest pickup point at checkout from a list, and you see it on the order."
       },
       "freeGift": {
         "tag": "Promotions",

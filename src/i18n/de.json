@@ -93,7 +93,7 @@
     },
     "darkMode": "Dunkler Modus",
     "lightMode": "Heller Modus",
-    "more": "Shop ansehen ↗",
+    "more": "Screenshots des Themes ansehen ↗",
     "all": "Alle Screenshots ↗",
     "devHint": "Entwickler, ein Befehl:",
     "items": {
@@ -256,7 +256,9 @@
         ]
       }
     ],
-    "note": "Ihr Entwickler fügt jede Funktion mit einem Befehl hinzu oder entfernt sie, und Ihre Daten bleiben erhalten.",
+    "note": "Ihr Entwickler fügt jede Funktion mit einem Befehl hinzu oder entfernt sie. Ihre Daten gehören Ihnen, aber beim Entfernen einer Funktion können die von ihr gespeicherten Daten gelöscht werden, etwa Erstattungen und ihre Gutschriften: Sichern Sie sie vorher.",
+    "checkoutLicense": "Der One-Page-Checkout ist ein Sylius-Plugin unter der Lizenz BUSL 1.1, die keine Open-Source-Lizenz ist: Im Produktivbetrieb muss die Sylius-Telemetrie aktiv bleiben, und das Plugin darf nicht für ein Konkurrenzangebot genutzt werden.",
+    "checkoutLicenseLink": "Lizenz lesen ↗",
     "ownTitle": "Von OpenColibri gepflegt",
     "ownIntro": "Plugins, die die Organisation selbst pflegt, für jeden Sylius-2-Shop.",
     "docs": "Dokumentation ↗",
@@ -266,7 +268,7 @@
         "status": "Etiketten folgen",
         "title": "Lieferung an Mondial-Relay-Paketshops",
         "name": "Mondial-Relay-Plugin",
-        "p": "Ihre Kunden wählen an der Kasse den nächsten Paketshop, auf einer Karte oder in einer Liste, und Sie sehen ihn in der Bestellung."
+        "p": "Ihre Kunden wählen an der Kasse den nächsten Paketshop aus einer Liste, und Sie sehen ihn in der Bestellung."
       },
       "freeGift": {
         "tag": "Aktionen",

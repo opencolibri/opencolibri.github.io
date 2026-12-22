@@ -18,6 +18,7 @@ const starterSite = 'https://starter.opencolibri.org/';
 const starterDocs = 'https://starter.opencolibri.org/docs/';
 const contributing = `${org}/.github/blob/main/CONTRIBUTING.md`;
 const manifesto = `${base}/manifesto/`;
+const checkoutLicense = 'https://github.com/Sylius/LiveOnePageCheckoutPlugin/blob/main/LICENSE';
 const discussions = `${org}/discussions/discussions`;
 const plugins = [
   { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
@@ -181,6 +182,7 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
       ))}
     </ul>
     <p class="feat-note">{t.features.note}</p>
+    <p class="feat-note">{t.features.checkoutLicense} <a href={checkoutLicense} target="_blank" rel="noopener">{t.features.checkoutLicenseLink}</a></p>
 
     <div class="plug-head-row">
       <h3 class="plug-title">{t.features.ownTitle}</h3>
@@ -197,7 +199,7 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
                 <span class="tag">{copy.tag}</span>
                 <span class="plug-status">{copy.status}</span>
               </div>
-              <h3>{copy.title}</h3>
+              <h4>{copy.title}</h4>
               <p>{copy.p}</p>
               <p class="plug-pkg"><span>{copy.name}</span> · <code>{plugin.package}</code></p>
               <div class="plug-links">
