@@ -276,6 +276,13 @@
         "title": "Un regalo en el carrito",
         "name": "Plugin Free Gift",
         "p": "Una bolsa de regalo a partir de 100 €, una pulsera con cada camiseta: el regalo entra solo en el carrito mientras se aplica la promoción, con las reglas y cupones de tus promociones habituales."
+      },
+      "passkey": {
+        "tag": "Seguridad",
+        "status": "Nuevo",
+        "title": "Entrar en el panel sin contraseña",
+        "name": "Plugin Admin Passkey Login",
+        "p": "Tu equipo abre el panel de la tienda con la huella, el rostro o una llave de seguridad, sin escribir usuario ni contraseña. El acceso con contraseña sigue funcionando."
       }
     }
   },

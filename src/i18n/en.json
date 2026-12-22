@@ -276,6 +276,13 @@
         "title": "A free gift in the cart",
         "name": "Free Gift plugin",
         "p": "A free tote bag above €100, a free bracelet with every T-shirt: the gift goes into the cart by itself while the promotion applies, with the rules and coupons of your usual promotions."
+      },
+      "passkey": {
+        "tag": "Security",
+        "status": "New",
+        "title": "Sign in to the admin without a password",
+        "name": "Admin Passkey Login plugin",
+        "p": "Your team opens the shop admin with a fingerprint, their face or a security key, with no username or password to type. Signing in with a password still works."
       }
     }
   },

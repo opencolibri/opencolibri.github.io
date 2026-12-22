@@ -276,6 +276,13 @@
         "title": "Ein Gratisgeschenk im Warenkorb",
         "name": "Free-Gift-Plugin",
         "p": "Eine Tasche gratis ab 100 €, ein Armband zu jedem T-Shirt: Das Geschenk landet von selbst im Warenkorb, solange die Aktion gilt, mit den Regeln und Gutscheincodes Ihrer üblichen Aktionen."
+      },
+      "passkey": {
+        "tag": "Sicherheit",
+        "status": "Neu",
+        "title": "Ohne Passwort im Admin anmelden",
+        "name": "Admin-Passkey-Login-Plugin",
+        "p": "Ihr Team öffnet den Admin des Shops per Fingerabdruck, Gesicht oder Sicherheitsschlüssel, ohne Benutzernamen oder Passwort einzugeben. Die Anmeldung mit Passwort funktioniert weiterhin."
       }
     }
   },

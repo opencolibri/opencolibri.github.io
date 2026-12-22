@@ -276,6 +276,13 @@
         "title": "Un cadeau offert dans le panier",
         "name": "Plugin Free Gift",
         "p": "Un tote bag offert dès 100 €, un bracelet avec chaque t-shirt : le cadeau entre seul dans le panier tant que la promotion s'applique, avec les règles et les codes de vos promotions habituelles."
+      },
+      "passkey": {
+        "tag": "Sécurité",
+        "status": "Nouveau",
+        "title": "Se connecter à l'admin sans mot de passe",
+        "name": "Plugin Admin Passkey Login",
+        "p": "Votre équipe ouvre l'admin de la boutique avec une empreinte, son visage ou une clé de sécurité, sans identifiant ni mot de passe à taper. La connexion par mot de passe fonctionne toujours."
       }
     }
   },

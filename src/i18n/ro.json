@@ -276,6 +276,13 @@
         "title": "Un cadou gratuit în coș",
         "name": "Pluginul Free Gift",
         "p": "O sacoșă gratuită de la 100 €, o brățară la fiecare tricou: cadoul intră singur în coș cât timp promoția se aplică, cu regulile și cupoanele promoțiilor tale obișnuite."
+      },
+      "passkey": {
+        "tag": "Securitate",
+        "status": "Nou",
+        "title": "Autentificare în admin fără parolă",
+        "name": "Pluginul Admin Passkey Login",
+        "p": "Echipa ta deschide adminul magazinului cu amprenta, fața sau o cheie de securitate, fără să tasteze un nume de utilizator sau o parolă. Autentificarea cu parolă funcționează în continuare."
       }
     }
   },
