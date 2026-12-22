@@ -1,0 +1,245 @@
+---
+// Small storefront scenes at the top of the feature cards. They are decorative (hidden from assistive technologies) and
+// carry no words, only figures and codes, so the same drawing serves every language.
+export type SceneName = 'payment' | 'delivery' | 'orders' | 'catalog' | 'trust' | 'international';
+
+interface Props {
+  name: SceneName;
+}
+
+const { name } = Astro.props;
+const viewBox = { payment: '0 0 520 220', delivery: '0 0 520 220', international: '0 0 560 270' }[name as string] ?? '0 0 345 190';
+const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
+---
+
+<div class={`scene scene-${name}`} aria-hidden="true">
+  <svg viewBox={viewBox} preserveAspectRatio="xMidYMid slice" focusable="false">
+    {name === 'payment' && (
+      <>
+        <circle class="wash" cx="70" cy="210" r="120" />
+        <g transform="rotate(7 150 120)"><g class="slide-back">
+          <rect class="warm" x="58" y="42" width="190" height="120" rx="14" />
+        </g></g>
+        <g transform="rotate(-7 150 120)"><g class="slide-front">
+          <rect class="ac" x="44" y="58" width="190" height="120" rx="14" />
+          <rect class="sun" x="62" y="82" width="30" height="22" rx="5" />
+          <path class="on-ac-line" d="M104 86q6 7 0 14M112 82q10 11 0 22" />
+          <g class="on-ac">
+            {[62, 104, 146].map((x) => [0, 9, 18, 27].map((d) => <circle cx={x + d + 3} cy="130" r="2.6" />))}
+            <text x="190" y="134.5" font-size="13">4242</text>
+            <rect x="62" y="152" width="62" height="6" rx="3" opacity=".6" />
+          </g>
+        </g></g>
+        <rect class="panel" x="282" y="22" width="206" height="176" rx="16" />
+        <rect class="picked" x="296" y="36" width="178" height="32" rx="9" />
+        <circle class="ac" cx="313" cy="52" r="8" />
+        <path class="on-ac-line pop" d="m309 52 3 3 5-6" />
+        <rect class="ac" x="332" y="44" width="25" height="16" rx="3" /><rect class="on-ac" x="332" y="48" width="25" height="3" />
+        <rect class="ink" x="368" y="49" width="70" height="6" rx="3" />
+        <rect class="row" x="296" y="74" width="178" height="32" rx="9" />
+        <circle class="radio" cx="313" cy="90" r="7" />
+        <path class="warm" d="M332 84a3 3 0 0 1 3-3h19v4h3v13h-22a3 3 0 0 1-3-3Z" /><circle class="panel-dot" cx="352" cy="91.5" r="2" />
+        <rect class="mute" x="368" y="87" width="52" height="6" rx="3" />
+        <rect class="row" x="296" y="112" width="178" height="32" rx="9" />
+        <circle class="radio" cx="313" cy="128" r="7" />
+        <path class="ac" d="m344 118 12 6v2h-24v-2Zm-10 10h3v7h-3Zm8 0h3v7h-3Zm8 0h3v7h-3Zm-18 8h24v2h-24Z" />
+        <rect class="mute" x="368" y="125" width="62" height="6" rx="3" />
+        <g class="press">
+          <rect class="ac" x="296" y="152" width="178" height="34" rx="17" />
+          <path class="on-ac-line" d="M359 167v-3a4 4 0 0 1 8 0v3" /><rect class="on-ac" x="356.5" y="167" width="13" height="9" rx="2" />
+          <text class="on-ac" x="378" y="174" font-size="14">48 €</text>
+        </g>
+      </>
+    )}
+
+    {name === 'delivery' && (
+      <>
+        <path class="park" d="M-10 150 120 118 160 240H-10Z" />
+        <path class="river" d="M330-20C310 60 420 90 400 150S450 220 440 250" />
+        <path class="street" d="M-10 72 540 34M-10 150 540 112M-10 226 540 182M88-10 146 240M216-10 262 240M480-10 500 240" />
+        <path class="lane" d="M-10 112 540 72M150-10 206 240M300-10 326 240" />
+        <path class="route" d="M122 141 239 133 226 52 304 46" />
+        <circle class="panel" cx="122" cy="141" r="19" />
+        <path class="ink" d="m122 130 11 10h-3v10h-16v-10h-3Z" />
+        <g transform="translate(424 178)"><path class="pin-soft" d="M0 0C-14-16-16-22-16-28a16 16 0 0 1 32 0c0 6-2 12-16 28Z" /><circle class="panel" cy="-28" r="6" /></g>
+        <g transform="translate(272 194)"><path class="pin-soft" d="M0 0C-14-16-16-22-16-28a16 16 0 0 1 32 0c0 6-2 12-16 28Z" /><circle class="panel" cy="-28" r="6" /></g>
+        <ellipse class="shade" cx="304" cy="100" rx="13" ry="4" />
+        <path class="route" d="M304 46V98" />
+        <g transform="translate(304 100)"><g class="bounce">
+          <path class="ac" d="M0 0C-21-25-25-34-25-44a25 25 0 0 1 50 0c0 10-4 19-25 44Z" />
+          <path class="on-ac-line" d="m-9-44 6 7 12-13" stroke-width="4" />
+        </g></g>
+        <g class="bubble">
+          <rect class="panel" x="342" y="28" width="158" height="68" rx="14" />
+          <path class="panel" d="m343 54-9 8 9 8Z" />
+          <rect class="tint" x="354" y="42" width="40" height="40" rx="10" />
+          <path class="ac" d="M362 53h24l3 8h-30Z" /><path class="ac" d="M362 63h24v11h-9v-7h-6v7h-9Z" />
+          <rect class="ink" x="404" y="46" width="72" height="7" rx="3.5" />
+          <rect class="mute" x="404" y="59" width="82" height="5" rx="2.5" />
+          <text class="ac" x="404" y="82" font-size="12">350 m</text>
+        </g>
+      </>
+    )}
+
+    {name === 'orders' && (
+      <>
+        <circle class="wash" cx="300" cy="20" r="100" />
+        <g transform="rotate(6 240 100)"><g class="invoice">
+          <path class="panel" d="M190 26h108v140l-9-7-9 7-9-7-9 7-9-7-9 7-9-7-9 7-9-7-9 7-9-7-9 7Z" />
+          <circle class="ac" cx="276" cy="48" r="11" /><text class="on-ac" x="276" y="52.5" font-size="13" text-anchor="middle">€</text>
+          {[74, 90, 106].map((y) => <><rect class="mute" x="214" y={y} width="36" height="5" rx="2.5" /><rect class="mute" x="268" y={y} width="19" height="5" rx="2.5" /></>)}
+          <path class="hair" d="M214 122h73" />
+          <rect class="ac" x="252" y="131" width="35" height="8" rx="4" />
+        </g></g>
+        <rect class="panel" x="38" y="20" width="156" height="152" rx="14" />
+        {[34, 68, 102].map((y) => (
+          <>
+            <circle class="ac" cx="60" cy={y + 13} r="9" /><path class="on-ac-line" d={`m56 ${y + 13} 3 3 5-6`} />
+            <rect class="ink" x="78" y={y + 5} width="54" height="6" rx="3" />
+            <rect class="mute" x="78" y={y + 16} width="96" height="5" rx="2.5" />
+          </>
+        ))}
+        <g class="press"><rect class="ac" x="52" y="136" width="128" height="24" rx="12" /><path class="on-ac-line" d="M108 148h16m-5-5 5 5-5 5" /></g>
+      </>
+    )}
+
+    {name === 'catalog' && (
+      <>
+        <circle class="wash" cx="40" cy="180" r="100" />
+        <rect class="panel" x="38" y="18" width="269" height="30" rx="15" />
+        <circle class="ac-line" cx="57" cy="32" r="5.5" /><path class="ac-line" d="m61 36 5 5" />
+        <rect class="ink typed" x="76" y="30" width="112" height="6" rx="3" />
+        <circle class="ac" cx="290" cy="33" r="9" /><path class="on-ac-line" d="m286 33 3 3 5-6" />
+        <rect class="panel" x="38" y="58" width="108" height="114" rx="14" />
+        <rect class="tint" x="46" y="66" width="92" height="70" rx="9" />
+        <g transform="translate(92 101) scale(1.55)"><path class="ac" d={shirt} /></g>
+        <rect class="ink" x="50" y="146" width="56" height="6" rx="3" /><rect class="mute" x="50" y="157" width="36" height="5" rx="2.5" />
+        {[['×1', '12 €'], ['×5', '10 €'], ['×10', '8 €']].map(([qty, price], i) => (
+          <g class={`tier tier-${i}`}>
+            <rect class={i === 2 ? 'ac' : 'panel'} x="156" y={58 + i * 40} width="151" height="34" rx="10" />
+            <text class={i === 2 ? 'on-ac' : 'soft'} x="170" y={80 + i * 40} font-size="13">{qty}</text>
+            <text class={i === 2 ? 'on-ac' : 'ink'} x="293" y={80 + i * 40} font-size="15" text-anchor="end">{price}</text>
+          </g>
+        ))}
+      </>
+    )}
+
+    {name === 'trust' && (
+      <>
+        <circle class="wash" cx="172" cy="68" r="92" />
+        <circle class="wash" cx="172" cy="68" r="64" />
+        <g class="pulse">
+          <path class="ac" d="M172 18c12 9 25 13 39 14v28c0 26-15 41-39 52-24-11-39-26-39-52V32c14-1 27-5 39-14Z" />
+          <path class="on-ac-line" d="m155 63 12 13 23-26" stroke-width="7" />
+        </g>
+        {[...'482916'].map((digit, i) => (
+          <g class="digit" style={`--i:${i}`}>
+            <rect class="panel" x={(i < 3 ? 44 : 57) + i * 42} y="128" width="34" height="42" rx="9" />
+            <text class="ink" x={(i < 3 ? 61 : 74) + i * 42} y="156.5" font-size="21" text-anchor="middle">{digit}</text>
+          </g>
+        ))}
+      </>
+    )}
+
+    {name === 'international' && (
+      <>
+        <circle class="wash" cx="280" cy="140" r="170" />
+        <circle class="wash" cx="280" cy="140" r="134" />
+        <circle class="ac" cx="280" cy="140" r="98" />
+        <path class="globe" d="M182 140h196M196 90h168M196 190h168M280 42v196M280 42c-66 54-66 142 0 196M280 42c66 54 66 142 0 196" />
+        <path class="flight" d="M150 78Q280-24 418 66M418 104Q440 170 398 206" />
+        {[
+          { x: 58, y: 62, flag: 'FR', price: '49 €' },
+          { x: 372, y: 52, flag: 'EN', price: '£42' },
+          { x: 330, y: 184, flag: 'RO', price: '249 lei' },
+        ].map(({ x, y, flag, price }, i) => (
+          <g transform={`translate(${x} ${y})`}><g class="float" style={`--i:${i}`}>
+            <rect class="panel" width="146" height="58" rx="14" />
+            <rect class="tint" x="9" y="9" width="40" height="40" rx="9" />
+            <g transform="translate(29 28.5) scale(.8)"><path class="ac" d={shirt} /></g>
+            <text class="soft" x="60" y="24" font-size="11">{flag}</text>
+            <text class="ink" x="60" y="43" font-size="17">{price}</text>
+          </g></g>
+        ))}
+        {['DE', 'ES'].map((code, i) => (
+          <g transform={`translate(${i ? 158 : 112} ${i ? 200 : 168})`}><circle class="panel" r="20" /><text class="ink" y="4.5" font-size="13" text-anchor="middle">{code}</text></g>
+        ))}
+      </>
+    )}
+  </svg>
+</div>
+
+<style>
+  /* One color of the hummingbird logo per scene: --bg behind it, --ac for what stands out. */
+  .scene { --on: light-dark(#ffffff, #0b1517); background: var(--bg); overflow: hidden; }
+  .scene-payment { --bg: light-dark(#bfece9, #0f3b3d); --ac: light-dark(#067c86, #3fc6cf); }
+  .scene-delivery { --bg: light-dark(#ffdcbf, #43291a); --ac: light-dark(#cf5312, #ff9a55); }
+  .scene-orders { --bg: light-dark(#fbcfde, #441d2e); --ac: light-dark(#c43773, #f27aa8); }
+  .scene-catalog { --bg: light-dark(#ffe98f, #3d3310); --ac: light-dark(#946200, #fbc712); }
+  .scene-trust { --bg: light-dark(#d8d5fa, #272350); --ac: light-dark(#494395, #aaa3f7); }
+  .scene-international { --bg: light-dark(#c5e4fa, #12314b); --ac: light-dark(#0c75bb, #5bb8f0); }
+
+  svg { display: block; width: 100%; height: 100%; }
+  text { font-family: var(--sans); font-weight: 700; letter-spacing: -.02em; }
+
+  .panel, .panel-dot { fill: var(--surface); }
+  .panel { filter: drop-shadow(0 3px 7px rgb(var(--shadow-rgb) / .13)); }
+  .ac { fill: var(--ac); }
+  .on-ac { fill: var(--on); }
+  .ink { fill: var(--ink); }
+  .soft { fill: var(--ink-soft); }
+  .mute { fill: light-dark(#cbd6d8, #3b5256); }
+  .tint { fill: var(--bg); }
+  .wash { fill: #ffffff; opacity: .28; }
+  .warm { fill: #f28731; }
+  .sun { fill: #fbc712; }
+  .ac-line, .on-ac-line, .hair, .globe, .flight { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ac-line { stroke: var(--ac); }
+  .on-ac-line { stroke: var(--on); }
+  .hair { stroke: var(--line); stroke-width: 1.5; }
+  .row { fill: none; stroke: var(--line); }
+  .picked { fill: color-mix(in srgb, var(--ac) 10%, transparent); stroke: var(--ac); stroke-width: 1.6; }
+  .radio { fill: none; stroke: var(--ink-soft); stroke-width: 1.5; }
+
+  .street, .lane, .river, .route { fill: none; }
+  .street, .lane { stroke: light-dark(#fff6ee, #5b3b28); }
+  .street { stroke-width: 13; }
+  .lane { stroke-width: 6; }
+  .river { stroke: light-dark(#a9dcec, #1d4a58); stroke-width: 30; }
+  .park { fill: light-dark(#c6e3b4, #2c4428); }
+  .route { stroke: var(--ac); stroke-width: 4; stroke-dasharray: 2 9; stroke-linecap: round; }
+  .pin-soft { fill: #a8785a; }
+  .shade { fill: rgb(0 0 0 / .2); }
+
+  .globe { stroke: var(--on); stroke-width: 1.6; opacity: .45; }
+  .flight { stroke: var(--ac); stroke-dasharray: 2 8; stroke-width: 3; }
+
+  :global(:root[data-theme='dark']) .wash { opacity: .06; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .wash { opacity: .06; } }
+
+  /* The scene plays when the pointer enters the card. */
+  @media (prefers-reduced-motion: no-preference) {
+    .slide-back, .slide-front, .invoice, .bubble, .tier, .float, .press { transition: transform .6s var(--ease); }
+    .bounce, .press, .pulse, .pop, .digit { transform-box: fill-box; transform-origin: center; }
+    .bounce { transform-origin: bottom; }
+    .typed { transform-box: fill-box; transform-origin: left; }
+
+    :global(.feat-card:hover) .slide-back { transform: translate(14px, -8px); }
+    :global(.feat-card:hover) .slide-front { transform: translate(-6px, 6px); }
+    :global(.feat-card:hover) .press { transform: scale(1.04); }
+    :global(.feat-card:hover) .pop { animation: scene-pop .5s var(--ease); }
+    :global(.feat-card:hover) .bounce { animation: scene-bounce .8s var(--ease); }
+    :global(.feat-card:hover) .route { animation: scene-route 1s linear infinite; }
+    :global(.feat-card:hover) .invoice { transform: translate(16px, -6px); }
+    :global(.feat-card:hover) .typed { animation: scene-type .8s steps(9); }
+    :global(.feat-card:hover) .tier-2 { transform: translateX(8px); }
+    :global(.feat-card:hover) .pulse { animation: scene-pulse .7s var(--ease); }
+    :global(.feat-card:hover) .digit { animation: scene-pop .45s var(--ease) calc(var(--i) * 70ms) backwards; }
+    :global(.feat-card:hover) .float { transform: translateY(-7px); transition-delay: calc(var(--i) * 80ms); }
+  }
+  @keyframes scene-pop { from { transform: scale(.3); opacity: 0; } }
+  @keyframes scene-bounce { 0%, 60%, 100% { transform: none; } 25% { transform: translateY(-16px); } 45% { transform: scale(1.08, .9); } 75% { transform: translateY(-5px); } }
+  @keyframes scene-route { to { stroke-dashoffset: -22; } }
+  @keyframes scene-type { from { transform: scaleX(0); } }
+  @keyframes scene-pulse { 40% { transform: scale(1.08); } }
+</style>
