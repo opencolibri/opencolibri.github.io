@@ -1,4 +1,5 @@
 ---
+import FeatureScene, { type SceneName } from './FeatureScene.astro';
 import LangSwitcher from './LangSwitcher.astro';
 import ThemeSwitcher from './ThemeSwitcher.astro';
 import Themes from './Themes.astro';
@@ -22,6 +23,8 @@ const plugins = [
   { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
   { key: 'freeGift', repo: 'sylius-free-gift-plugin', package: 'opencolibri/sylius-free-gift-plugin' },
 ] as const;
+// One scene per feature group, in the order of t.features.groups.
+const scenes: SceneName[] = ['payment', 'delivery', 'orders', 'catalog', 'trust', 'international'];
 // Brand marks drawn with the text color.
 const socials = [
   {
@@ -161,14 +164,17 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
     </div>
 
     <ul class="feat-grid">
-      {t.features.groups.map((group) => (
-        <li class="feat-card">
-          <span class="tag">{group.tag}</span>
-          <h3>{group.title}</h3>
-          <p>{group.p}</p>
-          <ul class="feat-items">
-            {group.items.map((item) => <li>{item}</li>)}
-          </ul>
+      {t.features.groups.map((group, i) => (
+        <li class={`feat-card feat-card--${scenes[i]}`}>
+          <FeatureScene name={scenes[i]} />
+          <div class="feat-body">
+            <span class="tag">{group.tag}</span>
+            <h3>{group.title}</h3>
+            <p>{group.p}</p>
+            <ul class="feat-items">
+              {group.items.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
         </li>
       ))}
     </ul>
