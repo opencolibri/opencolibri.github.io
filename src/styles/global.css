@@ -157,7 +157,7 @@ nav {
 .announce-in { display: flex; align-items: center; justify-content: center; gap: .9rem; padding-block: .7rem; }
 .announce p { margin: 0; }
 .announce-tag { font-size: .66rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
-    background: rgb(255 255 255 / .2); padding: .22rem .65rem; border-radius: 100px; white-space: nowrap; flex-shrink: 0; }
+    background: rgb(0 0 0 / .2); padding: .22rem .65rem; border-radius: 100px; white-space: nowrap; flex-shrink: 0; }
 
 /* ---- Hero ---- */
 .hero { padding-top: clamp(2.5rem, 3vw, 2.8rem); padding-bottom: clamp(2.5rem, 3vw, 2.8rem); }
@@ -384,7 +384,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .themes-head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.5rem clamp(2rem, 5vw, 3.5rem); align-items: end;
     margin-bottom: clamp(2rem, 4vw, 2.6rem); }
 @media (max-width: 900px) { .themes-head { grid-template-columns: minmax(0, 1fr); } }
-.themes-head .tag { font-size: .68rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); display: block; margin-bottom: .9rem; }
+.themes-head .tag { font-size: .68rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--teal-2); display: block; margin-bottom: .9rem; }
 .themes-head h2 { max-width: 16ch; }
 .themes-head .count { background: linear-gradient(100deg, var(--teal) 10%, var(--violet) 90%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .theme-proofs { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
@@ -401,7 +401,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
     background: var(--surface); border: 1px solid var(--line); border-radius: 100px; padding: .5rem 1rem; transition: color .15s, border-color .15s, background .15s; }
 .theme-filters button:hover { color: var(--ink); border-color: var(--teal); }
 .theme-filters button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
-.theme-filters .n { font-weight: 500; opacity: .75; margin-left: .35rem; }
+.theme-filters .n { font-weight: 500; margin-left: .35rem; }
 
 .theme-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
 @media (max-width: 960px) { .theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -459,7 +459,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .theme-install { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .6rem; margin: 0; font-size: .85rem; color: var(--ink-soft); min-width: 0; }
 .theme-install code { font-family: var(--mono); font-size: .82rem; color: var(--ink); background: var(--card); padding: .2rem .55rem; border-radius: 6px;
     white-space: nowrap; overflow-x: auto; max-width: 100%; }
-.theme-install-name { color: var(--teal); display: inline-block; }
+.theme-install-name { color: var(--teal-2); display: inline-block; }
 .theme-install-name.flash { animation: theme-name .45s var(--ease); }
 @keyframes theme-name { from { opacity: 0; transform: translateY(6px); } }
 
@@ -485,6 +485,7 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .manifesto-body ol { padding-left: 1.4rem; display: grid; gap: .9rem; }
 .manifesto-body li::marker { color: var(--teal); font-weight: 700; }
 .manifesto-body code, .manifesto-source code { font-family: var(--mono); font-size: .88em; background: var(--card); padding: .1em .4em; border-radius: 5px; }
+.manifesto-body a code, .manifesto-source a code { color: var(--teal-2); }
 .manifesto-source { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .93rem; }
 
 /* ---- Features ---- */

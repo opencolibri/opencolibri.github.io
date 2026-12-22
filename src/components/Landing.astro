@@ -60,12 +60,12 @@ const sections = [
 const footerLinks = [...sections, { id: 'organization', label: t.nav.organization }];
 ---
 
-<div class="announce" role="note">
+<aside class="announce" aria-label={t.announce.tag}>
   <div class="wrap announce-in">
     <span class="announce-tag">{t.announce.tag}</span>
     <p set:html={t.announce.textHtml} />
   </div>
-</div>
+</aside>
 
 <nav>
   <div class="wrap nav-in">
@@ -105,6 +105,7 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
   }
 </script>
 
+<main>
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
@@ -292,6 +293,7 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">

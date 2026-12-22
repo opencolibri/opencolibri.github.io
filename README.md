@@ -15,7 +15,13 @@ npm install     # install dependencies
 npm run dev     # http://localhost:4321/
 npm run build   # output to dist/
 npm run preview # serves dist/
+npm run a11y    # checks the accessibility of dist/ (build first)
 ```
+
+`npm run a11y` runs axe-core (WCAG 2.1 A and AA, landmarks, headings) on every page, at desktop and mobile widths, in the
+light and dark color schemes, and fails on any violation; pull requests run it too. It needs Google Chrome (or
+`CHROME_BIN`). Text over a gradient or an image is only counted "to review": check it by hand, like the focus rings and
+the hover states.
 
 ## Editing content
 
@@ -40,7 +46,7 @@ To add a partner, drop its SVG logo in `public/images/logo/` and add it to the `
 ## Deployment
 
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds the site and deploys `dist/` with
-`actions/deploy-pages` on every push to `main` (pull requests only build it).
+`actions/deploy-pages` on every push to `main` (pull requests only build it and check its accessibility).
 
 In the repository settings, **Settings → Pages → Build and deployment → Source** must be set to **GitHub Actions**.
 
