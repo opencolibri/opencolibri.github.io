@@ -25,6 +25,8 @@ const plugins = [
 ] as const;
 // One scene per feature group, in the order of t.features.groups.
 const scenes: SceneName[] = ['payment', 'delivery', 'orders', 'catalog', 'trust', 'international'];
+// Same for the cards of t.team.cards.
+const teamScenes: SceneName[] = ['agencies', 'contributors'];
 // Brand marks drawn with the text color.
 const socials = [
   {
@@ -217,18 +219,24 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
     </div>
 
     <div class="sov-grid team-grid">
-      {t.team.cards.map((card) => (
-        <div class="sov-card">
-          <span class="tag">{card.tag}</span>
-          <h3>{card.title}</h3>
-          <p>{card.p}</p>
+      {t.team.cards.map((card, i) => (
+        <div class="sov-card team-card">
+          <FeatureScene name={teamScenes[i]} />
+          <div class="team-body">
+            <span class="tag">{card.tag}</span>
+            <h3>{card.title}</h3>
+            <p>{card.p}</p>
+          </div>
         </div>
       ))}
-      <div class="sov-card team-yours">
-        <span class="tag">{t.team.yours.tag}</span>
-        <h3>{t.team.yours.title}</h3>
-        <p>{t.team.yours.p}</p>
-        <a href={`${discussions}/categories/general`} target="_blank" rel="noopener" class="btn btn-primary">{t.team.yours.cta}</a>
+      <div class="sov-card team-card team-yours">
+        <FeatureScene name="company" />
+        <div class="team-body">
+          <span class="tag">{t.team.yours.tag}</span>
+          <h3>{t.team.yours.title}</h3>
+          <p>{t.team.yours.p}</p>
+          <a href={`${discussions}/categories/general`} target="_blank" rel="noopener" class="btn btn-primary">{t.team.yours.cta}</a>
+        </div>
       </div>
     </div>
   </div>
