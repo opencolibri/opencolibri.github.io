@@ -168,18 +168,20 @@ const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
     )}
     {name === 'mondialRelay' && (
       <>
-        <path class="park" d="M380-10h150v86l-128 22Z" />
-        <path class="river" d="M200 236C300 190 420 214 540 150" />
-        <path class="street" d="M180 60 540 24M180 134 540 98M268-10 306 240M424-10 462 240" />
-        <path class="lane" d="M180 98 540 60M346-10 384 240M500-10 530 240" />
-        <circle class="radius" cx="366" cy="112" r="82" />
-        <circle class="panel" cx="366" cy="112" r="10" /><circle class="ac" cx="366" cy="112" r="5.5" />
-        {[[306, 176, 2], [446, 176, 3]].map(([x, y, n]) => (
-          <g transform={`translate(${x} ${y})`}><path class="pin-soft" d="M0 0C-15-17-18-24-18-31a18 18 0 0 1 36 0c0 7-3 14-18 31Z" /><text class="pin-n" y="-26" font-size="14" text-anchor="middle">{n}</text></g>
+        <circle class="wash" cx="386" cy="120" r="128" />
+        <ellipse class="shade" cx="386" cy="199" rx="112" ry="5" />
+        <rect class="panel" x="292" y="62" width="188" height="136" rx="8" />
+        <rect class="ac" x="292" y="30" width="188" height="34" rx="8" />
+        <path class="sign-pin" d="M386 61c-17-18-20-26-20-34a20 20 0 0 1 40 0c0 8-3 16-20 34Z" /><text class="ac" x="386" y="34" font-size="19" text-anchor="middle">1</text>
+        {[0, 1, 2, 3, 4, 5].map((i) => <path class={i % 2 ? 'awning' : 'ac'} d={`M${284 + i * 34} 64h34v18a17 13 0 0 1-34 0Z`} />)}
+        <rect class="tint" x="306" y="108" width="92" height="66" rx="6" />
+        <path class="hair" d="M306 141h92" />
+        {[[314, 121, 24, 20], [344, 115, 30, 26], [318, 148, 34, 26], [360, 152, 26, 22]].map(([x, y, w, h]) => (
+          <><rect class="pin-soft" x={x} y={y} width={w} height={h} rx="3" /><rect class="tape" x={x + w / 2 - 2.5} y={y} width="5" height={h} /></>
         ))}
-        <ellipse class="shade" cx="412" cy="86" rx="12" ry="4" />
-        <g transform="translate(412 86)"><g class="bounce">
-          <path class="ac" d="M0 0C-20-23-24-32-24-42a24 24 0 0 1 48 0c0 10-4 19-24 42Z" /><text class="on-ac" y="-35" font-size="19" text-anchor="middle">1</text>
+        <rect class="tint" x="412" y="108" width="54" height="90" rx="6" /><circle class="ac" cx="421" cy="156" r="3.5" />
+        <g transform="translate(486 198)"><g class="bounce">
+          <rect class="ac" x="-32" y="-42" width="50" height="42" rx="5" /><rect class="on-ac" x="-11" y="-42" width="8" height="42" opacity=".55" />
         </g></g>
         <rect class="panel" x="30" y="20" width="212" height="180" rx="16" />
         {['350 m', '600 m', '900 m'].map((distance, i) => (
@@ -388,9 +390,11 @@ const shirt = 'M-9-15 -21-9 -17 2 -11 0V16H11V0L17 2 21-9 9-15C6-10-6-10-9-15Z';
   .route { stroke: var(--ac); stroke-width: 4; stroke-dasharray: 2 9; stroke-linecap: round; }
   .pin-soft { fill: #a8785a; }
   .shade { fill: rgb(0 0 0 / .2); }
+  .sign-pin { fill: var(--on); stroke: var(--ac); stroke-width: 3; }
+  .awning { fill: light-dark(#fff6ee, #5b3b28); }
+  .tape { fill: #ffffff; opacity: .4; }
 
   .pin-n { fill: #ffffff; }
-  .radius { fill: color-mix(in srgb, var(--ac) 12%, transparent); stroke: var(--ac); stroke-width: 1.5; stroke-dasharray: 4 5; }
 
   .box { fill: light-dark(#e7415f, #d63c5a); }
   .box-lid { fill: light-dark(#cf2347, #ef5d78); }
