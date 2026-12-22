@@ -523,6 +523,9 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .plug-title { font-size: clamp(1.2rem, 2vw, 1.45rem); margin-bottom: .4rem; }
 .plug-head-row p { color: var(--ink-soft); margin: 0; }
 .feat-sec .plug-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.feat-sec .plug { padding: 0; overflow: hidden; }
+.plug .scene { aspect-ratio: 520 / 220; }
+.plug-body { display: flex; flex-direction: column; flex: 1; padding: clamp(1.4rem, 3vw, 2.1rem); }
 @media (max-width: 860px) { .feat-sec .plug-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---- Who is behind ---- */

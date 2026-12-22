@@ -24,7 +24,7 @@ npm run preview # serves dist/
 | Copy and locale metadata | `src/i18n/<code>.json` |
 | Layout, sections, partner logos, project links | `src/components/Landing.astro` |
 | Storefront themes (thumbnails fetched from `opencolibri/starter` at build time) | `src/components/Themes.astro` |
-| Illustrated scenes of the feature cards (inline SVG, no words, so every language shares them) | `src/components/FeatureScene.astro` |
+| Illustrated scenes of the feature and plugin cards (inline SVG, no words, so every language shares them) | `src/components/FeatureScene.astro` |
 | Styles (shared with the Colibri Starter website) | `src/styles/global.css` |
 | `<head>`, fonts | `src/layouts/Layout.astro` |
 
