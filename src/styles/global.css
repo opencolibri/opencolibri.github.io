@@ -529,6 +529,14 @@ footer { background: var(--paper); border-top: 1px solid var(--line); padding-bl
 .feat-sec .plug { padding: 0; overflow: hidden; }
 .plug .scene { aspect-ratio: 520 / 220; }
 .plug-body { display: flex; flex-direction: column; flex: 1; padding: clamp(1.4rem, 3vw, 2.1rem); }
+/* Alone on the last row: across it, with its scene on the side */
+@media (min-width: 861px) {
+    .feat-sec .plug:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row-reverse; }
+    .plug:last-child:nth-child(odd) .scene { flex: 0 0 50%; display: flex; align-items: center; }
+    .plug:last-child:nth-child(odd) .scene svg { height: auto; }
+    .plug:last-child:nth-child(odd) .plug-body { justify-content: center; }
+    .plug:last-child:nth-child(odd) .plug-links { margin-top: 0; }
+}
 @media (max-width: 860px) { .feat-sec .plug-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---- Who is behind ---- */

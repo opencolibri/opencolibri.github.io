@@ -23,6 +23,7 @@ const discussions = `${org}/discussions/discussions`;
 const plugins = [
   { key: 'mondialRelay', repo: 'sylius-mondial-relay-plugin', package: 'opencolibri/sylius-mondial-relay-plugin' },
   { key: 'freeGift', repo: 'sylius-free-gift-plugin', package: 'opencolibri/sylius-free-gift-plugin' },
+  { key: 'passkey', repo: 'sylius-admin-passkey-login-plugin', package: 'opencolibri/sylius-admin-passkey-login-plugin' },
 ] as const;
 // One scene per feature group, in the order of t.features.groups.
 const scenes: SceneName[] = ['payment', 'delivery', 'orders', 'catalog', 'trust', 'international'];
