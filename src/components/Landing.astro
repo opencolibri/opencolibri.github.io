@@ -189,15 +189,18 @@ const footerLinks = [...sections, { id: 'organization', label: t.nav.organizatio
         const copy = t.features.plugins[plugin.key];
         return (
           <li class="plug">
-            <div class="plug-head">
-              <span class="tag">{copy.tag}</span>
-              <span class="plug-status">{copy.status}</span>
-            </div>
-            <h3>{copy.title}</h3>
-            <p>{copy.p}</p>
-            <p class="plug-pkg"><span>{copy.name}</span> · <code>{plugin.package}</code></p>
-            <div class="plug-links">
-              <a href={`${org}/${plugin.repo}`} target="_blank" rel="noopener" class="btn btn-primary">{t.features.docs}</a>
+            <FeatureScene name={plugin.key} />
+            <div class="plug-body">
+              <div class="plug-head">
+                <span class="tag">{copy.tag}</span>
+                <span class="plug-status">{copy.status}</span>
+              </div>
+              <h3>{copy.title}</h3>
+              <p>{copy.p}</p>
+              <p class="plug-pkg"><span>{copy.name}</span> · <code>{plugin.package}</code></p>
+              <div class="plug-links">
+                <a href={`${org}/${plugin.repo}`} target="_blank" rel="noopener" class="btn btn-primary">{t.features.docs}</a>
+              </div>
             </div>
           </li>
         );
