@@ -57,7 +57,7 @@ const first = themes[0].slug;
       <ul class="theme-proofs">
         {t.themes.proofs.map((proof, i) => (
           <li>
-            <span class={`ic ic-${i}`} aria-hidden="true">{i === 1 ? 'AA' : i === 2 ? '$_' : ''}</span>
+            <span class={`ic ic-${i}`} aria-hidden="true">{i === 1 ? 'AA' : i === 2 ? '⇄' : ''}</span>
             <span><b>{proof.title}</b>{proof.p}</span>
           </li>
         ))}
@@ -83,7 +83,6 @@ const first = themes[0].slug;
                 <div class="shot-view">
                   <Image class="shot-light" src={`${previews}/${theme.slug}-light.webp`} alt="" width={480} height={300} loading="lazy" />
                   <Image class="shot-dark" src={`${previews}/${theme.slug}-dark.webp`} alt="" width={480} height={300} loading="lazy" />
-                  <span class="shot-edge" aria-hidden="true"></span>
                   <span class="shot-pill" aria-hidden="true">
                     <span class="pill-dark">{t.themes.darkMode}</span><span class="pill-light">{t.themes.lightMode}</span>
                   </span>
@@ -100,9 +99,14 @@ const first = themes[0].slug;
       })}
     </ul>
 
-    <div class="theme-install">
-      <code>castor sylius:theme:setup <span class="theme-install-name">{first}</span></code>
-      <p>{t.themes.installHint} <a href={docs} target="_blank" rel="noopener">{t.themes.all}</a></p>
+    <div class="theme-next">
+      <div class="theme-next-cta">
+        <a href={docs} target="_blank" rel="noopener" class="btn btn-primary">{t.themes.all}</a>
+      </div>
+      <p class="theme-install">
+        <span>{t.themes.devHint}</span>
+        <code>castor sylius:theme:setup <span class="theme-install-name">{first}</span></code>
+      </p>
     </div>
   </div>
 </section>
